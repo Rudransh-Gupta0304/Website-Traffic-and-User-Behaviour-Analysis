@@ -1,0 +1,44 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python test/cache tools
+.pytest_cache/
+.mypy_cache/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Generated processed data (keep raw and clean project datasets)
+data/processed/*
+!data/processed/.gitkeep

@@ -1,0 +1,1858 @@
+session_id,visitor_id,session_start,event_count,page_view_events,distinct_pages,traffic_source,source_group,device_type,landing_page,landing_page_type,converted
+UNKNOWN_E0000378_S00001,UNKNOWN_E0000378,2026-02-17 01:18:11+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+UNKNOWN_E0000504_S00001,UNKNOWN_E0000504,2026-02-10 22:29:18+00:00,1,0,1,Social,Social,Desktop,/checkout,checkout,False
+UNKNOWN_E0000677_S00001,UNKNOWN_E0000677,2026-01-04 05:37:48+00:00,1,0,1,Organic Search,Search,Desktop,/product/101,product,False
+UNKNOWN_E0001142_S00001,UNKNOWN_E0001142,2026-02-14 13:19:07+00:00,1,0,1,Paid Search,Search,Mobile,/product/102,product,False
+UNKNOWN_E0001183_S00001,UNKNOWN_E0001183,2026-02-27 00:16:00+00:00,1,0,1,Direct,Direct,Desktop,/cart,cart,False
+UNKNOWN_E0001486_S00001,UNKNOWN_E0001486,2026-02-19 19:35:18+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+UNKNOWN_E0001745_S00001,UNKNOWN_E0001745,2026-01-24 12:20:32+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+UNKNOWN_E0001816_S00001,UNKNOWN_E0001816,2026-02-16 15:20:32+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+UNKNOWN_E0001821_S00001,UNKNOWN_E0001821,2026-02-26 07:27:10+00:00,1,0,1,Organic Search,Search,Tablet,/cart,cart,False
+UNKNOWN_E0001855_S00001,UNKNOWN_E0001855,2026-01-24 06:07:06+00:00,1,0,1,Social,Social,Mobile,/cart,cart,False
+UNKNOWN_E0001960_S00001,UNKNOWN_E0001960,2026-02-20 15:42:28+00:00,1,0,1,Paid Search,Search,Mobile,/confirmation,conversion,True
+UNKNOWN_E0002290_S00001,UNKNOWN_E0002290,2026-02-24 16:22:25+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+UNKNOWN_E0002385_S00001,UNKNOWN_E0002385,2026-02-15 23:49:04+00:00,1,0,1,Paid Search,Search,Desktop,/product/104,product,False
+UNKNOWN_E0002640_S00001,UNKNOWN_E0002640,2026-02-06 14:55:57+00:00,1,0,1,Referral,Referral,Mobile,/product/102,product,False
+UNKNOWN_E0002769_S00001,UNKNOWN_E0002769,2026-02-11 08:53:19+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+UNKNOWN_E0002940_S00001,UNKNOWN_E0002940,2026-02-14 09:20:26+00:00,1,0,1,Social,Social,Tablet,/product/102,product,False
+UNKNOWN_E0003170_S00001,UNKNOWN_E0003170,2026-02-16 03:31:51+00:00,1,0,1,Referral,Referral,Desktop,/product/102,product,False
+UNKNOWN_E0004304_S00001,UNKNOWN_E0004304,2026-03-01 09:45:38+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+UNKNOWN_E0004406_S00001,UNKNOWN_E0004406,2026-03-01 04:22:29+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0001_S00001,V0001,2026-02-22 06:35:19+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0001_S00002,V0001,2026-02-22 08:21:31+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0001_S00003,V0001,2026-02-27 02:49:07+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0001_S00004,V0001,2026-02-27 04:22:23+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0002_S00001,V0002,2026-01-04 13:12:24+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0002_S00002,V0002,2026-02-25 21:26:41+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0002_S00003,V0002,2026-02-26 00:27:25+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0002_S00004,V0002,2026-02-26 02:02:34+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0003_S00001,V0003,2026-01-22 12:07:47+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0003_S00002,V0003,2026-02-05 14:42:21+00:00,2,1,2,Referral,Referral,Unknown,/products,category,False
+V0003_S00003,V0003,2026-02-05 15:34:20+00:00,4,1,4,Referral,Referral,Mobile,/search,search,False
+V0003_S00004,V0003,2026-02-05 16:26:13+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0003_S00005,V0003,2026-02-05 18:40:38+00:00,5,1,5,Organic Search,Search,Mobile,/search,search,True
+V0004_S00001,V0004,2026-01-30 23:51:08+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0005_S00001,V0005,2026-01-31 08:46:28+00:00,4,1,4,Direct,Direct,Tablet,/blog,content,False
+V0005_S00002,V0005,2026-02-22 08:10:56+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0005_S00003,V0005,2026-02-22 10:31:35+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0006_S00001,V0006,2026-01-28 12:03:13+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0006_S00002,V0006,2026-01-28 13:42:40+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0007_S00001,V0007,2026-02-18 18:30:32+00:00,2,1,2,Social,Social,Mobile,/blog,content,False
+V0007_S00002,V0007,2026-02-18 20:30:16+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0007_S00003,V0007,2026-02-18 23:13:46+00:00,4,1,4,Direct,Direct,Desktop,/,home,False
+V0007_S00004,V0007,2026-02-21 16:33:29+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0007_S00005,V0007,2026-02-21 17:33:34+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0007_S00006,V0007,2026-02-21 19:51:07+00:00,5,1,5,Direct,Direct,Desktop,/,home,True
+V0007_S00007,V0007,2026-02-21 22:55:45+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0008_S00001,V0008,2026-01-13 21:47:54+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0008_S00002,V0008,2026-01-14 00:48:34+00:00,4,1,4,Paid Search,Search,Tablet,/,home,False
+V0009_S00001,V0009,2026-01-05 13:17:51+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0009_S00002,V0009,2026-02-19 10:15:52+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0009_S00003,V0009,2026-02-26 23:43:03+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0009_S00004,V0009,2026-02-27 01:58:57+00:00,2,1,2,Organic Search,Search,Tablet,/blog,content,False
+V0010_S00001,V0010,2026-01-14 17:17:08+00:00,3,1,3,Paid Search,Search,Desktop,/search,search,False
+V0010_S00002,V0010,2026-02-19 14:43:28+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0010_S00003,V0010,2026-02-19 17:33:26+00:00,4,1,4,Referral,Referral,Desktop,/,home,False
+V0010_S00004,V0010,2026-02-19 19:37:29+00:00,3,0,3,Paid Search,Search,Desktop,/product/103,product,False
+V0010_S00005,V0010,2026-02-26 17:31:13+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0010_S00006,V0010,2026-02-26 19:46:34+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0010_S00007,V0010,2026-02-26 21:08:00+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0011_S00001,V0011,2026-02-10 23:38:23+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0011_S00002,V0011,2026-02-14 20:25:07+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0011_S00003,V0011,2026-02-14 22:24:18+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0011_S00004,V0011,2026-02-15 00:46:15+00:00,5,1,5,Organic Search,Search,Desktop,/blog,content,True
+V0012_S00001,V0012,2026-02-11 05:22:06+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0012_S00002,V0012,2026-02-11 07:25:45+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0012_S00003,V0012,2026-02-19 17:39:43+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0013_S00001,V0013,2026-01-02 18:06:57+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0013_S00002,V0013,2026-02-20 23:54:30+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0014_S00001,V0014,2026-02-27 22:06:02+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0015_S00001,V0015,2026-02-22 10:36:12+00:00,4,1,4,Social,Social,Mobile,/search,search,False
+V0015_S00002,V0015,2026-02-22 13:01:34+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0016_S00001,V0016,2026-01-26 22:20:16+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0017_S00001,V0017,2026-02-06 14:57:47+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0017_S00002,V0017,2026-02-06 17:02:35+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0017_S00003,V0017,2026-02-06 18:59:03+00:00,2,1,2,Referral,Referral,Desktop,/search,search,False
+V0018_S00001,V0018,2026-02-10 12:19:41+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0018_S00002,V0018,2026-02-12 12:44:37+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0018_S00003,V0018,2026-02-19 21:18:36+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0018_S00004,V0018,2026-02-19 23:04:01+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0018_S00005,V0018,2026-02-20 00:12:30+00:00,5,1,5,Referral,Referral,Desktop,/,home,True
+V0020_S00001,V0020,2026-01-25 12:16:44+00:00,5,1,5,Referral,Referral,Mobile,/blog,content,True
+V0020_S00002,V0020,2026-01-31 21:06:29+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0020_S00003,V0020,2026-01-31 23:00:33+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0020_S00004,V0020,2026-02-20 14:08:29+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0020_S00005,V0020,2026-02-20 16:06:55+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0020_S00006,V0020,2026-02-20 18:50:10+00:00,3,1,3,Referral,Referral,Mobile,/search,search,False
+V0020_S00007,V0020,2026-02-20 21:26:25+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0021_S00001,V0021,2026-02-07 23:31:10+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0021_S00002,V0021,2026-02-08 01:48:48+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0021_S00003,V0021,2026-02-08 03:24:34+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0022_S00001,V0022,2026-02-14 12:54:20+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0022_S00002,V0022,2026-02-14 14:19:24+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0022_S00003,V0022,2026-02-14 15:37:54+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0023_S00001,V0023,2026-02-07 17:15:21+00:00,2,1,2,Direct,Direct,Mobile,/unknown,unknown,False
+V0023_S00002,V0023,2026-02-07 19:05:17+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0023_S00003,V0023,2026-02-16 18:20:23+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0024_S00001,V0024,2026-01-20 15:50:02+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0024_S00002,V0024,2026-02-06 01:06:45+00:00,5,1,5,Paid Search,Search,Tablet,/search,search,True
+V0024_S00003,V0024,2026-02-12 02:55:20+00:00,4,1,4,Paid Search,Search,Mobile,/,home,False
+V0024_S00004,V0024,2026-02-19 05:05:55+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0024_S00005,V0024,2026-02-19 06:35:23+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0024_S00006,V0024,2026-02-19 09:31:01+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0024_S00007,V0024,2026-02-25 05:20:59+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0025_S00001,V0025,2026-01-30 11:19:23+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0025_S00002,V0025,2026-02-25 18:02:18+00:00,5,1,5,Paid Search,Search,Desktop,/products,category,True
+V0025_S00003,V0025,2026-02-25 20:57:42+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0025_S00004,V0025,2026-02-25 22:46:24+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0025_S00005,V0025,2026-02-26 01:00:51+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0026_S00001,V0026,2026-02-08 22:24:09+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0027_S00001,V0027,2026-01-14 05:50:46+00:00,4,1,4,Paid Search,Search,Desktop,/search,search,False
+V0027_S00002,V0027,2026-02-19 13:34:44+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0027_S00003,V0027,2026-02-19 16:30:15+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0027_S00004,V0027,2026-02-19 19:07:54+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0028_S00001,V0028,2026-02-16 15:46:49+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0028_S00002,V0028,2026-02-24 22:30:50+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0028_S00003,V0028,2026-02-25 01:22:36+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0028_S00004,V0028,2026-02-25 04:04:36+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0029_S00001,V0029,2026-01-31 03:59:25+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0029_S00002,V0029,2026-01-31 14:45:32+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0029_S00003,V0029,2026-01-31 16:12:56+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0029_S00004,V0029,2026-02-09 18:34:36+00:00,5,1,5,Social,Social,Desktop,/products,category,True
+V0029_S00005,V0029,2026-02-09 20:17:37+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0029_S00006,V0029,2026-02-15 20:26:57+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0029_S00007,V0029,2026-02-15 22:53:38+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0029_S00008,V0029,2026-02-28 07:53:22+00:00,5,1,5,Direct,Direct,Mobile,/,home,True
+V0030_S00001,V0030,2026-01-31 23:05:37+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0030_S00002,V0030,2026-02-01 00:36:03+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0030_S00003,V0030,2026-02-01 03:01:59+00:00,3,1,3,Organic Search,Search,Tablet,/,home,False
+V0030_S00004,V0030,2026-02-01 06:09:10+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0031_S00001,V0031,2026-01-25 23:20:59+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0031_S00002,V0031,2026-02-07 08:02:55+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0031_S00003,V0031,2026-02-07 10:40:32+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0031_S00004,V0031,2026-02-07 13:02:46+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0032_S00001,V0032,2026-02-08 09:30:55+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0033_S00001,V0033,2026-02-21 02:12:09+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0033_S00002,V0033,2026-02-21 04:28:31+00:00,4,1,4,Paid Search,Search,Tablet,/,home,False
+V0033_S00003,V0033,2026-02-21 05:45:47+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0034_S00001,V0034,2026-01-01 00:55:31+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0034_S00002,V0034,2026-02-13 23:08:22+00:00,4,1,4,Social,Social,Mobile,/,home,False
+V0034_S00003,V0034,2026-02-14 00:32:09+00:00,5,1,5,Referral,Referral,Mobile,/search,search,True
+V0034_S00004,V0034,2026-02-14 02:40:56+00:00,4,1,4,Direct,Direct,Desktop,/search,search,False
+V0034_S00005,V0034,2026-02-14 04:22:50+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0034_S00006,V0034,2026-02-14 05:47:56+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0036_S00001,V0036,2026-02-28 12:22:59+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0036_S00002,V0036,2026-02-28 14:53:39+00:00,3,1,3,Referral,Referral,Mobile,/,home,False
+V0036_S00003,V0036,2026-02-28 17:11:51+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0037_S00001,V0037,2026-02-18 04:47:37+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0037_S00002,V0037,2026-02-21 21:29:09+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0037_S00003,V0037,2026-02-21 23:54:08+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0037_S00004,V0037,2026-02-22 02:00:24+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0038_S00001,V0038,2026-02-23 19:59:33+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0038_S00002,V0038,2026-02-23 22:49:36+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0038_S00003,V0038,2026-02-24 01:41:28+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0039_S00001,V0039,2026-02-04 06:48:09+00:00,4,1,4,Paid Search,Search,Desktop,/,home,False
+V0039_S00002,V0039,2026-02-12 13:21:10+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0039_S00003,V0039,2026-02-12 15:27:27+00:00,4,1,4,Organic Search,Search,Desktop,/products,category,False
+V0039_S00004,V0039,2026-02-12 18:10:51+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0039_S00005,V0039,2026-02-12 19:57:43+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0040_S00001,V0040,2026-01-18 06:34:42+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0040_S00002,V0040,2026-01-18 08:21:12+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0040_S00003,V0040,2026-02-24 03:39:16+00:00,4,1,4,Organic Search,Search,Tablet,/blog,content,False
+V0040_S00004,V0040,2026-02-24 06:36:16+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0040_S00005,V0040,2026-02-24 09:10:06+00:00,5,1,5,Direct,Direct,Mobile,/,home,True
+V0041_S00001,V0041,2026-02-10 16:04:27+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0041_S00002,V0041,2026-02-23 15:28:39+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0042_S00001,V0042,2026-01-06 11:14:00+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0042_S00002,V0042,2026-01-06 13:35:27+00:00,2,1,2,Organic Search,Search,Tablet,/blog,content,False
+V0042_S00003,V0042,2026-03-01 16:21:30+00:00,5,1,5,Paid Search,Search,Desktop,/products,category,True
+V0042_S00004,V0042,2026-03-01 19:14:26+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0043_S00001,V0043,2026-02-07 06:07:38+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0043_S00002,V0043,2026-02-13 04:00:42+00:00,1,1,1,Paid Search,Search,Desktop,/search,search,False
+V0044_S00001,V0044,2026-02-09 21:59:19+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0044_S00002,V0044,2026-02-14 12:04:00+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0044_S00003,V0044,2026-02-14 13:25:27+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0045_S00001,V0045,2026-01-09 19:34:19+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0045_S00002,V0045,2026-01-09 22:06:49+00:00,3,1,3,Referral,Referral,Mobile,/products,category,False
+V0046_S00001,V0046,2026-01-19 05:09:15+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0046_S00002,V0046,2026-01-31 23:32:00+00:00,5,1,5,Organic Search,Search,Tablet,/search,search,True
+V0046_S00003,V0046,2026-02-04 00:21:40+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0047_S00001,V0047,2026-02-07 05:56:39+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0047_S00002,V0047,2026-02-22 00:35:30+00:00,4,1,4,Referral,Referral,Tablet,/blog,content,False
+V0047_S00003,V0047,2026-02-22 03:21:13+00:00,2,1,2,Social,Social,Tablet,/products,category,False
+V0047_S00004,V0047,2026-02-24 11:30:28+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0048_S00001,V0048,2026-01-31 12:27:52+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0048_S00002,V0048,2026-02-18 21:02:16+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0048_S00003,V0048,2026-02-18 22:19:48+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0048_S00004,V0048,2026-03-01 21:29:28+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0049_S00001,V0049,2026-01-10 13:30:18+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0050_S00001,V0050,2026-03-01 10:24:22+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0050_S00002,V0050,2026-03-01 12:18:56+00:00,3,1,3,Referral,Referral,Mobile,/search,search,False
+V0050_S00003,V0050,2026-03-01 14:53:13+00:00,4,1,4,Organic Search,Search,Desktop,/,home,False
+V0051_S00001,V0051,2026-02-17 16:14:16+00:00,4,1,4,Paid Search,Search,Desktop,/search,search,False
+V0051_S00002,V0051,2026-02-17 17:26:01+00:00,2,1,2,Other,Other,Tablet,/,home,False
+V0052_S00001,V0052,2026-01-29 20:06:12+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0052_S00002,V0052,2026-02-18 11:36:41+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0052_S00003,V0052,2026-02-18 14:08:59+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0053_S00001,V0053,2026-01-18 02:51:37+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0053_S00002,V0053,2026-02-01 19:49:44+00:00,4,1,4,Referral,Referral,Mobile,/blog,content,False
+V0054_S00001,V0054,2026-02-25 22:46:15+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0054_S00002,V0054,2026-03-01 18:21:58+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0054_S00003,V0054,2026-03-01 19:55:21+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0054_S00004,V0054,2026-03-01 21:38:01+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0054_S00005,V0054,2026-03-01 23:13:19+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0055_S00001,V0055,2026-02-27 11:44:29+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0055_S00002,V0055,2026-02-27 13:26:04+00:00,2,1,2,Paid Search,Search,Tablet,/,home,False
+V0056_S00001,V0056,2026-02-22 07:37:38+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0056_S00002,V0056,2026-02-22 09:24:56+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0056_S00003,V0056,2026-02-22 10:56:09+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0056_S00004,V0056,2026-02-22 13:34:48+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0057_S00001,V0057,2026-03-01 06:30:14+00:00,4,1,4,Social,Social,Mobile,/,home,False
+V0058_S00001,V0058,2026-02-10 00:20:29+00:00,4,1,4,Organic Search,Search,Desktop,/,home,False
+V0058_S00002,V0058,2026-02-10 01:29:52+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0058_S00003,V0058,2026-02-10 03:58:50+00:00,5,1,5,Organic Search,Search,Desktop,/products,category,True
+V0059_S00001,V0059,2026-02-02 09:48:38+00:00,4,1,4,Social,Social,Desktop,/search,search,False
+V0060_S00001,V0060,2026-02-17 16:10:45+00:00,3,1,3,Referral,Referral,Mobile,/search,search,False
+V0061_S00001,V0061,2026-02-09 11:06:41+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0061_S00002,V0061,2026-02-19 16:52:29+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0061_S00003,V0061,2026-02-19 19:05:08+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0061_S00004,V0061,2026-02-19 20:27:00+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0062_S00001,V0062,2026-01-14 08:42:27+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0062_S00002,V0062,2026-01-31 00:01:23+00:00,5,1,5,Paid Search,Search,Desktop,/search,search,True
+V0062_S00003,V0062,2026-01-31 02:43:19+00:00,4,1,4,Social,Social,Mobile,/products,category,False
+V0062_S00004,V0062,2026-01-31 05:35:35+00:00,3,1,3,Direct,Direct,Mobile,/blog,content,False
+V0063_S00001,V0063,2026-02-05 02:01:08+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0063_S00002,V0063,2026-02-20 02:03:17+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0063_S00003,V0063,2026-02-21 01:24:31+00:00,5,1,5,Paid Search,Search,Mobile,/blog,content,True
+V0063_S00004,V0063,2026-02-21 02:42:09+00:00,4,1,4,Paid Search,Search,Tablet,/,home,False
+V0064_S00001,V0064,2026-02-23 18:43:18+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0064_S00002,V0064,2026-02-23 19:48:09+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0064_S00003,V0064,2026-02-23 21:40:00+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0065_S00001,V0065,2026-02-18 20:00:22+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0065_S00002,V0065,2026-02-20 18:27:15+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0065_S00003,V0065,2026-02-20 20:15:35+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0065_S00004,V0065,2026-02-20 21:42:30+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0065_S00005,V0065,2026-02-21 00:08:16+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0066_S00001,V0066,2026-03-01 02:19:28+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0068_S00001,V0068,2026-01-08 16:16:48+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0068_S00002,V0068,2026-01-11 06:48:58+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0069_S00001,V0069,2026-01-03 04:27:31+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0069_S00002,V0069,2026-01-21 16:16:08+00:00,4,1,4,Organic Search,Search,Tablet,/blog,content,False
+V0070_S00001,V0070,2026-02-01 23:10:44+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0070_S00002,V0070,2026-02-02 00:31:15+00:00,3,1,3,Referral,Referral,Mobile,/,home,False
+V0071_S00001,V0071,2026-03-01 16:08:50+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0071_S00002,V0071,2026-03-01 17:54:16+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0071_S00003,V0071,2026-03-01 19:43:05+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0072_S00001,V0072,2026-02-01 06:51:55+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0072_S00002,V0072,2026-02-01 09:25:22+00:00,4,1,4,Paid Search,Search,Mobile,/blog,content,False
+V0074_S00001,V0074,2026-02-04 16:03:08+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0074_S00002,V0074,2026-02-11 14:34:49+00:00,4,1,4,Direct,Direct,Mobile,/blog,content,False
+V0075_S00001,V0075,2026-01-13 20:04:22+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0076_S00001,V0076,2026-02-02 14:12:35+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0076_S00002,V0076,2026-02-02 16:11:13+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0076_S00003,V0076,2026-02-02 18:16:23+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0077_S00001,V0077,2026-01-06 22:50:20+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0077_S00002,V0077,2026-01-13 05:19:15+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0079_S00001,V0079,2026-01-20 05:33:43+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0079_S00002,V0079,2026-01-20 08:07:48+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0080_S00001,V0080,2026-01-24 23:07:12+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0080_S00002,V0080,2026-02-12 00:24:57+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0080_S00003,V0080,2026-02-16 22:49:12+00:00,4,1,4,Paid Search,Search,Desktop,/blog,content,False
+V0080_S00004,V0080,2026-02-27 01:46:35+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0081_S00001,V0081,2026-02-19 01:55:03+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0081_S00002,V0081,2026-02-19 03:46:11+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0081_S00003,V0081,2026-02-19 05:59:54+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0081_S00004,V0081,2026-02-27 05:54:12+00:00,4,1,4,Referral,Referral,Tablet,/products,category,False
+V0082_S00001,V0082,2026-01-30 21:48:19+00:00,4,1,4,Paid Search,Search,Tablet,/blog,content,False
+V0082_S00002,V0082,2026-01-30 23:07:56+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0082_S00003,V0082,2026-01-31 00:55:44+00:00,5,1,5,Direct,Direct,Desktop,/blog,content,True
+V0083_S00001,V0083,2026-01-12 08:04:40+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0084_S00001,V0084,2026-01-27 14:22:51+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0084_S00002,V0084,2026-01-27 17:12:18+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0084_S00003,V0084,2026-01-27 18:47:24+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0084_S00004,V0084,2026-01-27 21:30:23+00:00,5,1,5,Social,Social,Desktop,/blog,content,True
+V0085_S00001,V0085,2026-01-08 16:43:07+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0085_S00002,V0085,2026-01-21 07:42:11+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0085_S00003,V0085,2026-02-21 06:23:20+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0085_S00004,V0085,2026-02-21 08:20:12+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0086_S00001,V0086,2026-01-10 00:17:15+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0086_S00002,V0086,2026-01-14 18:06:44+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0086_S00003,V0086,2026-01-31 06:46:33+00:00,2,1,2,Referral,Referral,Desktop,/search,search,False
+V0086_S00004,V0086,2026-02-18 23:42:37+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0087_S00001,V0087,2026-02-16 19:06:13+00:00,3,1,3,Referral,Referral,Tablet,/blog,content,False
+V0087_S00002,V0087,2026-02-17 09:47:12+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0087_S00003,V0087,2026-02-17 12:13:59+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0087_S00004,V0087,2026-02-17 14:41:51+00:00,3,1,3,Paid Search,Search,Desktop,/blog,content,False
+V0087_S00005,V0087,2026-02-17 16:35:43+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0087_S00006,V0087,2026-02-17 19:06:36+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0088_S00001,V0088,2026-02-12 11:46:18+00:00,3,1,3,Social,Social,Tablet,/search,search,False
+V0088_S00002,V0088,2026-02-12 14:47:41+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0088_S00003,V0088,2026-02-12 16:51:20+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0088_S00004,V0088,2026-02-12 19:24:56+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0089_S00001,V0089,2026-02-15 09:14:13+00:00,5,1,5,Organic Search,Search,Mobile,/search,search,True
+V0089_S00002,V0089,2026-02-15 10:45:55+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0089_S00003,V0089,2026-02-15 13:05:43+00:00,5,1,5,Paid Search,Search,Tablet,/products,category,True
+V0089_S00004,V0089,2026-02-15 15:34:57+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0090_S00001,V0090,2026-02-02 13:29:55+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0090_S00002,V0090,2026-02-02 16:18:34+00:00,3,1,3,Social,Social,Desktop,/products,category,False
+V0090_S00003,V0090,2026-02-02 17:07:32+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0090_S00004,V0090,2026-02-02 19:42:24+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0091_S00001,V0091,2026-02-22 22:52:22+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0091_S00002,V0091,2026-02-24 17:02:27+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0091_S00003,V0091,2026-02-24 19:45:05+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0091_S00004,V0091,2026-02-24 22:34:38+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0091_S00005,V0091,2026-02-24 23:52:36+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0091_S00006,V0091,2026-02-25 00:58:00+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0092_S00001,V0092,2026-01-23 18:56:50+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0092_S00002,V0092,2026-01-26 23:51:26+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0092_S00003,V0092,2026-02-22 07:06:27+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0092_S00004,V0092,2026-02-26 17:50:08+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0092_S00005,V0092,2026-02-26 19:27:49+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0092_S00006,V0092,2026-02-26 20:41:56+00:00,1,1,1,Other,Other,Desktop,/products,category,False
+V0093_S00001,V0093,2026-02-16 17:07:00+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0093_S00002,V0093,2026-02-16 17:53:59+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0093_S00003,V0093,2026-02-16 20:08:39+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0093_S00004,V0093,2026-02-20 23:37:42+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0093_S00005,V0093,2026-02-21 00:41:35+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0093_S00006,V0093,2026-02-24 05:47:07+00:00,3,1,3,Paid Search,Search,Desktop,/,home,False
+V0093_S00007,V0093,2026-02-24 07:02:12+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0094_S00001,V0094,2026-02-20 20:38:32+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0094_S00002,V0094,2026-02-20 21:26:17+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0094_S00003,V0094,2026-02-20 23:18:27+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0095_S00001,V0095,2026-01-26 08:43:44+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0095_S00002,V0095,2026-02-05 03:50:23+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0096_S00001,V0096,2026-01-03 07:56:33+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0096_S00002,V0096,2026-01-15 13:54:12+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0096_S00003,V0096,2026-01-15 16:38:31+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0097_S00001,V0097,2026-02-08 05:43:37+00:00,2,1,2,Other,Other,Mobile,/,home,False
+V0097_S00002,V0097,2026-02-15 20:28:55+00:00,2,1,2,Social,Social,Tablet,/products,category,False
+V0098_S00001,V0098,2026-01-01 23:22:13+00:00,5,1,5,Referral,Referral,Tablet,/products,category,True
+V0098_S00002,V0098,2026-02-12 20:59:32+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0099_S00001,V0099,2026-01-12 16:16:08+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0099_S00002,V0099,2026-02-20 04:14:16+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0099_S00003,V0099,2026-02-20 06:54:08+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0100_S00001,V0100,2026-01-29 23:46:10+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0100_S00002,V0100,2026-01-30 02:18:50+00:00,3,1,3,Social,Social,Tablet,/products,category,False
+V0100_S00003,V0100,2026-02-18 09:51:36+00:00,1,1,1,Referral,Referral,Unknown,/,home,False
+V0101_S00001,V0101,2026-01-28 07:56:28+00:00,5,1,5,Paid Search,Search,Tablet,/,home,True
+V0101_S00002,V0101,2026-02-22 17:37:06+00:00,3,1,3,Direct,Direct,Mobile,/blog,content,False
+V0102_S00001,V0102,2026-01-19 14:05:08+00:00,4,1,4,Social,Social,Mobile,/blog,content,False
+V0103_S00001,V0103,2026-02-22 05:30:25+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0103_S00002,V0103,2026-02-24 02:49:42+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0103_S00003,V0103,2026-02-24 04:50:16+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0103_S00004,V0103,2026-02-24 06:49:45+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0103_S00005,V0103,2026-02-24 08:48:09+00:00,3,1,3,Social,Social,Desktop,/products,category,False
+V0104_S00001,V0104,2026-02-27 08:44:49+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0104_S00002,V0104,2026-02-27 10:37:21+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0104_S00003,V0104,2026-02-27 12:30:12+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0104_S00004,V0104,2026-02-28 03:07:09+00:00,4,1,4,Referral,Referral,Mobile,/blog,content,False
+V0105_S00001,V0105,2026-02-12 12:40:33+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0105_S00002,V0105,2026-02-12 14:35:02+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0105_S00003,V0105,2026-02-12 16:53:17+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0105_S00004,V0105,2026-02-12 18:46:53+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0106_S00001,V0106,2026-01-25 17:11:19+00:00,4,1,4,Paid Search,Search,Desktop,/search,search,False
+V0106_S00002,V0106,2026-02-15 17:48:41+00:00,3,1,3,Paid Search,Search,Tablet,/blog,content,False
+V0106_S00003,V0106,2026-02-15 19:17:25+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0106_S00004,V0106,2026-02-15 22:10:57+00:00,5,1,5,Referral,Referral,Tablet,/products,category,True
+V0106_S00005,V0106,2026-02-27 04:50:06+00:00,4,1,4,Social,Social,Desktop,/products,category,False
+V0107_S00001,V0107,2026-01-27 20:10:36+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0107_S00002,V0107,2026-01-27 22:09:00+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0108_S00001,V0108,2026-02-08 15:14:27+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0109_S00001,V0109,2026-01-11 15:20:58+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0109_S00002,V0109,2026-02-28 15:05:59+00:00,3,1,3,Direct,Direct,Desktop,/,home,False
+V0109_S00003,V0109,2026-02-28 16:55:01+00:00,4,1,4,Organic Search,Search,Mobile,/search,search,False
+V0109_S00004,V0109,2026-02-28 18:27:33+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0109_S00005,V0109,2026-02-28 20:37:05+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0109_S00006,V0109,2026-02-28 22:38:34+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0109_S00007,V0109,2026-03-01 01:01:41+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0110_S00001,V0110,2026-01-01 11:56:55+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0110_S00002,V0110,2026-01-10 09:38:58+00:00,4,1,4,Direct,Direct,Desktop,/search,search,False
+V0110_S00003,V0110,2026-02-27 16:18:28+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0110_S00004,V0110,2026-02-27 18:29:25+00:00,3,1,3,Direct,Direct,Mobile,/blog,content,False
+V0111_S00001,V0111,2026-02-11 00:42:06+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0111_S00002,V0111,2026-02-11 03:15:37+00:00,4,1,4,Social,Social,Tablet,/,home,False
+V0111_S00003,V0111,2026-02-11 06:01:05+00:00,4,1,4,Organic Search,Search,Mobile,/blog,content,False
+V0111_S00004,V0111,2026-02-11 06:57:49+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0111_S00005,V0111,2026-02-11 11:50:44+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0112_S00001,V0112,2026-02-13 05:37:54+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0112_S00002,V0112,2026-02-13 07:21:31+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0112_S00003,V0112,2026-02-13 08:18:25+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0112_S00004,V0112,2026-02-13 10:24:57+00:00,2,1,2,Organic Search,Search,Mobile,/,home,False
+V0113_S00001,V0113,2026-02-25 09:38:42+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0113_S00002,V0113,2026-02-25 11:36:29+00:00,4,1,4,Social,Social,Desktop,/,home,False
+V0114_S00001,V0114,2026-01-15 03:56:15+00:00,1,1,1,Direct,Direct,Tablet,/products,category,False
+V0114_S00002,V0114,2026-02-17 18:45:48+00:00,2,1,2,Organic Search,Search,Mobile,/,home,False
+V0115_S00001,V0115,2026-01-23 01:14:42+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0116_S00001,V0116,2026-02-06 14:36:43+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0116_S00002,V0116,2026-02-06 15:51:40+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0116_S00003,V0116,2026-02-28 16:26:05+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0116_S00004,V0116,2026-02-28 19:26:31+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0116_S00005,V0116,2026-02-28 21:21:10+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0116_S00006,V0116,2026-02-28 22:46:16+00:00,5,1,5,Paid Search,Search,Mobile,/products,category,True
+V0117_S00001,V0117,2026-01-02 17:01:26+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0117_S00002,V0117,2026-02-12 10:32:45+00:00,5,1,5,Social,Social,Tablet,/products,category,True
+V0117_S00003,V0117,2026-02-12 12:35:51+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0118_S00001,V0118,2026-01-12 11:01:40+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0118_S00002,V0118,2026-01-12 12:01:40+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0119_S00001,V0119,2026-01-11 16:42:59+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0119_S00002,V0119,2026-01-11 18:04:54+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0119_S00003,V0119,2026-02-08 14:04:09+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0119_S00004,V0119,2026-02-08 16:56:23+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0119_S00005,V0119,2026-03-01 08:25:58+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0120_S00001,V0120,2026-02-13 07:00:19+00:00,4,1,4,Other,Other,Mobile,/search,search,False
+V0120_S00002,V0120,2026-02-13 08:49:03+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0120_S00003,V0120,2026-02-17 04:24:44+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0121_S00001,V0121,2026-02-17 07:06:48+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0121_S00002,V0121,2026-02-17 09:29:30+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0121_S00003,V0121,2026-02-17 11:42:16+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0121_S00004,V0121,2026-02-17 14:06:10+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0121_S00005,V0121,2026-02-17 15:07:26+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0121_S00006,V0121,2026-02-17 16:14:53+00:00,5,1,5,Social,Social,Desktop,/products,category,True
+V0122_S00001,V0122,2026-01-30 10:29:24+00:00,5,1,5,Social,Social,Tablet,/,home,True
+V0122_S00002,V0122,2026-01-30 13:35:40+00:00,1,1,1,Referral,Referral,Desktop,/unknown,unknown,False
+V0122_S00003,V0122,2026-01-30 15:42:02+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0122_S00004,V0122,2026-01-30 18:37:33+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0123_S00001,V0123,2026-01-01 04:42:11+00:00,5,1,5,Direct,Direct,Desktop,/products,category,True
+V0123_S00002,V0123,2026-01-06 20:40:04+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0123_S00003,V0123,2026-01-28 00:55:46+00:00,4,1,4,Referral,Referral,Tablet,/,home,False
+V0124_S00001,V0124,2026-01-03 20:03:24+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0124_S00002,V0124,2026-02-06 13:18:35+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0124_S00003,V0124,2026-02-06 14:54:46+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0124_S00004,V0124,2026-02-06 17:37:58+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0124_S00005,V0124,2026-02-22 14:09:30+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0124_S00006,V0124,2026-02-22 16:48:35+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0124_S00007,V0124,2026-02-22 18:56:23+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0125_S00001,V0125,2026-02-08 04:26:39+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0125_S00002,V0125,2026-02-08 07:01:35+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0126_S00001,V0126,2026-02-12 02:38:36+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0129_S00001,V0129,2026-01-14 04:27:55+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0130_S00001,V0130,2026-02-27 01:52:33+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0130_S00002,V0130,2026-02-27 03:14:08+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0130_S00003,V0130,2026-02-27 04:28:59+00:00,3,1,3,Paid Search,Search,Desktop,/products,category,False
+V0131_S00001,V0131,2026-02-01 09:36:12+00:00,5,1,5,Paid Search,Search,Mobile,/blog,content,True
+V0131_S00002,V0131,2026-02-01 10:42:02+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0131_S00003,V0131,2026-02-01 12:11:54+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0131_S00004,V0131,2026-02-01 13:51:51+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0131_S00005,V0131,2026-02-01 16:06:55+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0132_S00001,V0132,2026-01-06 11:20:46+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0132_S00002,V0132,2026-02-12 22:24:00+00:00,5,1,5,Paid Search,Search,Tablet,/blog,content,True
+V0132_S00003,V0132,2026-02-17 02:15:58+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0132_S00004,V0132,2026-02-17 04:50:11+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0132_S00005,V0132,2026-02-17 06:08:33+00:00,1,0,1,Social,Social,Mobile,/,home,False
+V0132_S00006,V0132,2026-02-17 07:49:03+00:00,3,1,3,Referral,Referral,Tablet,/unknown,unknown,False
+V0132_S00007,V0132,2026-02-19 07:43:40+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0133_S00001,V0133,2026-01-29 12:33:00+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0133_S00002,V0133,2026-02-08 18:26:35+00:00,4,1,4,Direct,Direct,Mobile,/,home,False
+V0133_S00003,V0133,2026-02-08 20:04:38+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0134_S00001,V0134,2026-01-13 13:40:10+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0134_S00002,V0134,2026-01-31 16:41:58+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0135_S00001,V0135,2026-03-01 00:15:15+00:00,5,1,5,Paid Search,Search,Desktop,/search,search,True
+V0136_S00001,V0136,2026-02-15 22:13:28+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0136_S00002,V0136,2026-02-16 00:14:40+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0136_S00003,V0136,2026-02-16 02:42:50+00:00,3,1,3,Paid Search,Search,Desktop,/,home,False
+V0136_S00004,V0136,2026-02-16 03:40:03+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0136_S00005,V0136,2026-03-01 10:45:04+00:00,5,1,5,Organic Search,Search,Desktop,/,home,True
+V0137_S00001,V0137,2026-01-27 20:53:16+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0137_S00002,V0137,2026-02-16 18:07:53+00:00,3,1,3,Organic Search,Search,Tablet,/blog,content,False
+V0137_S00003,V0137,2026-02-16 19:46:43+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0138_S00001,V0138,2026-01-21 04:02:44+00:00,1,1,1,Paid Search,Search,Desktop,/search,search,False
+V0138_S00002,V0138,2026-02-27 21:31:17+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0138_S00003,V0138,2026-02-27 22:21:27+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0138_S00004,V0138,2026-02-28 00:24:11+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0138_S00005,V0138,2026-02-28 01:34:41+00:00,4,1,4,Referral,Referral,Desktop,/blog,content,False
+V0138_S00006,V0138,2026-02-28 04:04:48+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0139_S00001,V0139,2026-01-27 18:57:03+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0139_S00002,V0139,2026-01-27 21:08:48+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0139_S00003,V0139,2026-01-27 23:02:27+00:00,4,1,4,Organic Search,Search,Tablet,/search,search,False
+V0140_S00001,V0140,2026-01-20 10:57:26+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0140_S00002,V0140,2026-01-31 05:20:18+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0140_S00003,V0140,2026-01-31 16:53:53+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0140_S00004,V0140,2026-02-19 03:57:37+00:00,4,1,4,Social,Social,Mobile,/search,search,False
+V0140_S00005,V0140,2026-02-19 06:21:22+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0141_S00001,V0141,2026-01-25 22:22:40+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0142_S00001,V0142,2026-02-06 13:05:49+00:00,3,1,3,Organic Search,Search,Mobile,/products,category,False
+V0142_S00002,V0142,2026-02-12 22:06:40+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0142_S00003,V0142,2026-02-12 23:58:44+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0142_S00004,V0142,2026-02-13 01:34:21+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0143_S00001,V0143,2026-02-10 10:20:23+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0143_S00002,V0143,2026-02-10 13:00:27+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0144_S00001,V0144,2026-02-22 13:59:45+00:00,1,1,1,Paid Search,Search,Tablet,/products,category,False
+V0144_S00002,V0144,2026-02-22 15:27:30+00:00,1,1,1,Direct,Direct,Tablet,/products,category,False
+V0144_S00003,V0144,2026-02-22 16:17:57+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0144_S00004,V0144,2026-02-22 18:51:55+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0144_S00005,V0144,2026-02-22 21:45:41+00:00,2,1,2,Organic Search,Search,Tablet,/blog,content,False
+V0145_S00001,V0145,2026-01-14 04:18:05+00:00,4,1,4,Organic Search,Search,Tablet,/,home,False
+V0145_S00002,V0145,2026-02-06 09:35:57+00:00,3,1,3,Direct,Direct,Desktop,/blog,content,False
+V0146_S00001,V0146,2026-01-24 18:26:15+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0146_S00002,V0146,2026-01-24 20:09:55+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0146_S00003,V0146,2026-01-24 21:59:26+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0146_S00004,V0146,2026-02-21 20:38:23+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0147_S00001,V0147,2026-02-23 14:56:56+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0147_S00002,V0147,2026-02-23 17:27:09+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0148_S00001,V0148,2026-01-20 23:07:15+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0148_S00002,V0148,2026-02-21 21:31:08+00:00,4,1,4,Referral,Referral,Desktop,/,home,False
+V0148_S00003,V0148,2026-02-21 23:42:12+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0148_S00004,V0148,2026-02-22 00:36:02+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0149_S00001,V0149,2026-02-24 01:06:32+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0149_S00002,V0149,2026-02-24 04:01:28+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0149_S00003,V0149,2026-02-24 05:36:37+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0150_S00001,V0150,2026-01-02 08:55:03+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0150_S00002,V0150,2026-02-25 07:42:36+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0150_S00003,V0150,2026-02-25 10:38:23+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0150_S00004,V0150,2026-02-25 11:42:16+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0151_S00001,V0151,2026-02-15 14:31:59+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0152_S00001,V0152,2026-02-01 05:10:23+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0152_S00002,V0152,2026-02-26 09:28:34+00:00,5,1,5,Direct,Direct,Tablet,/,home,True
+V0152_S00003,V0152,2026-02-27 16:23:30+00:00,4,1,4,Organic Search,Search,Mobile,/search,search,False
+V0152_S00004,V0152,2026-02-27 17:48:12+00:00,3,1,3,Social,Social,Desktop,/blog,content,False
+V0152_S00005,V0152,2026-02-27 19:32:53+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0152_S00006,V0152,2026-02-27 21:41:15+00:00,3,1,3,Direct,Direct,Tablet,/products,category,False
+V0152_S00007,V0152,2026-02-27 22:54:29+00:00,4,1,4,Referral,Referral,Desktop,/,home,False
+V0153_S00001,V0153,2026-01-18 01:04:44+00:00,4,1,4,Social,Social,Tablet,/products,category,False
+V0153_S00002,V0153,2026-01-18 02:42:08+00:00,3,1,3,Social,Social,Mobile,/,home,False
+V0155_S00001,V0155,2026-01-26 17:08:17+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0155_S00002,V0155,2026-02-07 06:16:10+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0155_S00003,V0155,2026-02-07 09:10:26+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0156_S00001,V0156,2026-01-30 17:01:13+00:00,3,1,3,Referral,Referral,Tablet,/,home,False
+V0156_S00002,V0156,2026-01-30 19:21:01+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0158_S00001,V0158,2026-02-14 18:20:50+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0158_S00002,V0158,2026-02-24 17:15:16+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0158_S00003,V0158,2026-02-24 18:32:01+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0158_S00004,V0158,2026-02-24 21:07:05+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0159_S00001,V0159,2026-02-13 02:16:50+00:00,3,1,3,Social,Social,Tablet,/blog,content,False
+V0160_S00001,V0160,2026-02-18 02:56:18+00:00,5,1,5,Direct,Direct,Desktop,/,home,True
+V0160_S00002,V0160,2026-02-22 16:27:49+00:00,3,1,3,Social,Social,Desktop,/blog,content,False
+V0160_S00003,V0160,2026-02-22 17:26:53+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0160_S00004,V0160,2026-02-22 19:49:42+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0160_S00005,V0160,2026-02-22 20:50:29+00:00,3,1,3,Referral,Referral,Mobile,/search,search,False
+V0161_S00001,V0161,2026-02-23 18:18:00+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0161_S00002,V0161,2026-02-23 19:15:21+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0161_S00003,V0161,2026-02-23 21:00:19+00:00,2,1,2,Direct,Direct,Desktop,/blog,content,False
+V0162_S00001,V0162,2026-01-17 03:30:08+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0162_S00002,V0162,2026-01-17 05:49:59+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0162_S00003,V0162,2026-01-27 05:53:46+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0162_S00004,V0162,2026-01-27 08:56:26+00:00,3,1,3,Social,Social,Desktop,/,home,False
+V0162_S00005,V0162,2026-03-01 22:54:49+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0162_S00006,V0162,2026-03-02 01:57:48+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0162_S00007,V0162,2026-03-02 04:09:45+00:00,3,1,3,Social,Social,Mobile,/products,category,False
+V0163_S00001,V0163,2026-02-06 13:39:04+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0164_S00001,V0164,2026-02-08 11:09:07+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0164_S00002,V0164,2026-02-27 19:33:54+00:00,2,1,2,Organic Search,Search,Mobile,/,home,False
+V0164_S00003,V0164,2026-02-27 21:23:19+00:00,3,1,3,Social,Social,Desktop,/blog,content,False
+V0165_S00001,V0165,2026-01-14 19:03:49+00:00,4,1,4,Paid Search,Search,Tablet,/search,search,False
+V0165_S00002,V0165,2026-02-06 23:52:54+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0165_S00003,V0165,2026-02-14 08:58:23+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0166_S00001,V0166,2026-01-22 07:48:46+00:00,3,1,3,Paid Search,Search,Tablet,/blog,content,False
+V0166_S00002,V0166,2026-02-15 15:42:45+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0166_S00003,V0166,2026-02-15 17:33:33+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0166_S00004,V0166,2026-02-15 20:13:05+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0166_S00005,V0166,2026-02-15 21:06:41+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0167_S00001,V0167,2026-02-22 04:10:26+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0168_S00001,V0168,2026-02-15 22:04:17+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0168_S00002,V0168,2026-02-15 23:48:53+00:00,3,1,3,Paid Search,Search,Desktop,/search,search,False
+V0168_S00003,V0168,2026-02-16 01:11:09+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0168_S00004,V0168,2026-02-22 13:29:05+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0169_S00001,V0169,2026-02-17 07:45:40+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0169_S00002,V0169,2026-02-17 10:38:55+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0170_S00001,V0170,2026-02-20 07:02:26+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0170_S00002,V0170,2026-02-20 09:05:42+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0171_S00001,V0171,2026-01-12 11:21:12+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0172_S00001,V0172,2026-01-28 09:27:45+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0172_S00002,V0172,2026-01-28 11:44:44+00:00,1,1,1,Paid Search,Search,Desktop,/search,search,False
+V0172_S00003,V0172,2026-01-28 13:09:51+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0173_S00001,V0173,2026-02-06 05:25:54+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0173_S00002,V0173,2026-02-06 07:17:44+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0173_S00003,V0173,2026-02-06 09:54:14+00:00,5,1,5,Paid Search,Search,Desktop,/,home,True
+V0173_S00004,V0173,2026-02-20 13:48:04+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0173_S00005,V0173,2026-02-20 16:29:37+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0174_S00001,V0174,2026-02-13 01:14:15+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0174_S00002,V0174,2026-02-17 23:17:53+00:00,4,1,4,Social,Social,Desktop,/search,search,False
+V0174_S00003,V0174,2026-02-22 02:31:40+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0174_S00004,V0174,2026-02-22 04:35:01+00:00,3,1,3,Paid Search,Search,Desktop,/,home,False
+V0175_S00001,V0175,2026-02-13 00:21:05+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0175_S00002,V0175,2026-02-13 01:12:01+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0176_S00001,V0176,2026-02-18 11:45:41+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0176_S00002,V0176,2026-02-24 05:24:13+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0177_S00001,V0177,2026-02-22 21:15:30+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0178_S00001,V0178,2026-02-08 00:18:15+00:00,3,0,3,Paid Search,Search,Tablet,/search,search,False
+V0178_S00002,V0178,2026-02-28 07:32:43+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0178_S00003,V0178,2026-02-28 10:07:39+00:00,4,1,4,Social,Social,Mobile,/products,category,False
+V0178_S00004,V0178,2026-02-28 13:09:28+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0179_S00001,V0179,2026-01-06 13:20:13+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0179_S00002,V0179,2026-01-24 06:12:30+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0180_S00001,V0180,2026-02-01 01:17:05+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0180_S00002,V0180,2026-02-01 02:36:38+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0180_S00003,V0180,2026-02-01 03:28:52+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0180_S00004,V0180,2026-02-18 22:25:09+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0181_S00001,V0181,2026-01-16 20:15:30+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0182_S00001,V0182,2026-02-25 04:30:25+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0182_S00002,V0182,2026-02-25 07:20:49+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0183_S00001,V0183,2026-01-11 22:58:01+00:00,3,1,3,Referral,Referral,Tablet,/blog,content,False
+V0183_S00002,V0183,2026-01-25 12:44:37+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0183_S00003,V0183,2026-01-28 18:07:22+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0183_S00004,V0183,2026-01-28 19:46:55+00:00,4,1,4,Referral,Referral,Mobile,/blog,content,False
+V0183_S00005,V0183,2026-01-28 21:04:45+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0183_S00006,V0183,2026-02-19 08:01:24+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0183_S00007,V0183,2026-02-19 08:54:12+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0184_S00001,V0184,2026-01-07 03:18:35+00:00,3,1,3,Organic Search,Search,Desktop,/blog,content,False
+V0184_S00002,V0184,2026-02-06 19:18:21+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0184_S00003,V0184,2026-02-06 20:55:07+00:00,3,1,3,Direct,Direct,Mobile,/,home,False
+V0184_S00004,V0184,2026-02-19 01:45:38+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0184_S00005,V0184,2026-03-01 03:04:18+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0184_S00006,V0184,2026-03-01 05:44:04+00:00,3,1,3,Referral,Referral,Mobile,/,home,False
+V0185_S00001,V0185,2026-01-21 18:44:00+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0185_S00002,V0185,2026-02-04 07:56:22+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0185_S00003,V0185,2026-02-27 15:16:29+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0185_S00004,V0185,2026-02-27 18:06:58+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0185_S00005,V0185,2026-02-27 18:59:28+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0186_S00001,V0186,2026-02-25 20:26:15+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0186_S00002,V0186,2026-02-25 21:23:44+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0186_S00003,V0186,2026-02-25 22:14:50+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0187_S00001,V0187,2026-01-31 04:47:58+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0187_S00002,V0187,2026-01-31 06:31:09+00:00,3,1,3,Social,Social,Desktop,/,home,False
+V0187_S00003,V0187,2026-01-31 09:37:14+00:00,3,1,3,Paid Search,Search,Mobile,/,home,False
+V0187_S00004,V0187,2026-01-31 11:36:55+00:00,4,1,4,Referral,Referral,Mobile,/search,search,False
+V0187_S00005,V0187,2026-01-31 13:04:45+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0187_S00006,V0187,2026-02-08 09:11:35+00:00,3,1,3,Organic Search,Search,Mobile,/products,category,False
+V0188_S00001,V0188,2026-01-14 23:32:41+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0188_S00002,V0188,2026-02-15 03:04:48+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0188_S00003,V0188,2026-02-15 05:45:49+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0189_S00001,V0189,2026-01-17 13:44:19+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0189_S00002,V0189,2026-02-10 06:40:20+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0189_S00003,V0189,2026-02-11 08:39:20+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0190_S00001,V0190,2026-02-26 00:40:22+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0190_S00002,V0190,2026-02-28 13:28:08+00:00,3,1,3,Referral,Referral,Mobile,/search,search,False
+V0191_S00001,V0191,2026-02-10 22:27:54+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0191_S00002,V0191,2026-02-11 00:24:29+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0191_S00003,V0191,2026-02-27 07:33:16+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0191_S00004,V0191,2026-02-27 09:25:05+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0192_S00001,V0192,2026-02-04 11:52:22+00:00,5,1,5,Social,Social,Mobile,/products,category,True
+V0192_S00002,V0192,2026-02-16 16:57:59+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0192_S00003,V0192,2026-02-28 12:15:42+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0192_S00004,V0192,2026-02-28 14:12:30+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0192_S00005,V0192,2026-02-28 15:37:20+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0192_S00006,V0192,2026-02-28 18:08:12+00:00,5,1,5,Referral,Referral,Desktop,/search,search,True
+V0193_S00001,V0193,2026-02-27 15:37:32+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0193_S00002,V0193,2026-02-27 18:18:51+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0193_S00003,V0193,2026-02-27 20:09:29+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0194_S00001,V0194,2026-03-01 03:53:37+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0194_S00002,V0194,2026-03-01 05:37:26+00:00,5,1,5,Referral,Referral,Tablet,/,home,True
+V0194_S00003,V0194,2026-03-01 06:31:30+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0195_S00001,V0195,2026-02-03 23:20:27+00:00,2,1,2,Referral,Referral,Desktop,/,home,False
+V0195_S00002,V0195,2026-02-04 01:47:14+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0196_S00001,V0196,2026-01-14 03:05:09+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0196_S00002,V0196,2026-01-28 12:43:35+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0196_S00003,V0196,2026-01-28 13:35:57+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0197_S00001,V0197,2026-02-22 11:26:53+00:00,3,1,3,Social,Social,Mobile,/products,category,False
+V0198_S00001,V0198,2026-01-07 03:32:31+00:00,3,1,3,Referral,Referral,Tablet,/products,category,False
+V0198_S00002,V0198,2026-02-22 18:01:13+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0198_S00003,V0198,2026-02-22 21:06:43+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0198_S00004,V0198,2026-02-26 23:09:17+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0199_S00001,V0199,2026-02-18 14:53:19+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0199_S00002,V0199,2026-02-18 15:46:57+00:00,5,1,5,Paid Search,Search,Tablet,/,home,True
+V0200_S00001,V0200,2026-02-10 20:00:12+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0200_S00002,V0200,2026-02-10 22:42:41+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0200_S00003,V0200,2026-02-11 00:28:26+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0201_S00001,V0201,2026-01-30 03:40:29+00:00,2,1,2,Paid Search,Search,Desktop,/search,search,False
+V0201_S00002,V0201,2026-01-30 06:39:16+00:00,3,1,3,Organic Search,Search,Desktop,/,home,False
+V0201_S00003,V0201,2026-01-30 08:42:46+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0202_S00001,V0202,2026-01-07 01:07:16+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0202_S00002,V0202,2026-01-27 18:33:29+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0202_S00003,V0202,2026-01-27 20:51:35+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0203_S00001,V0203,2026-01-12 00:31:08+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0203_S00002,V0203,2026-01-12 03:14:05+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0203_S00003,V0203,2026-02-01 07:23:24+00:00,4,1,4,Paid Search,Search,Desktop,/,home,False
+V0203_S00004,V0203,2026-02-01 10:30:44+00:00,3,1,3,Organic Search,Search,Mobile,/products,category,False
+V0203_S00005,V0203,2026-02-01 12:55:26+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0204_S00001,V0204,2026-02-03 16:32:20+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0206_S00001,V0206,2026-01-09 17:42:44+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0207_S00001,V0207,2026-02-21 04:27:41+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0207_S00002,V0207,2026-02-21 07:22:05+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0207_S00003,V0207,2026-03-01 08:32:31+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0208_S00001,V0208,2026-01-18 01:42:04+00:00,5,1,5,Paid Search,Search,Mobile,/blog,content,True
+V0209_S00001,V0209,2026-01-13 09:06:00+00:00,2,1,2,Social,Social,Mobile,/blog,content,False
+V0210_S00001,V0210,2026-02-11 01:17:15+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0210_S00002,V0210,2026-02-11 02:10:23+00:00,5,1,5,Social,Social,Mobile,/products,category,True
+V0211_S00001,V0211,2026-01-13 13:59:05+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0211_S00002,V0211,2026-01-22 16:57:56+00:00,2,1,2,Paid Search,Search,Desktop,/search,search,False
+V0211_S00003,V0211,2026-02-28 12:20:30+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0211_S00004,V0211,2026-02-28 15:14:26+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0211_S00005,V0211,2026-02-28 17:13:32+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0211_S00006,V0211,2026-02-28 19:43:08+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0211_S00007,V0211,2026-02-28 21:57:48+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0211_S00008,V0211,2026-02-28 23:09:34+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0211_S00009,V0211,2026-02-28 23:56:49+00:00,5,1,5,Direct,Direct,Tablet,/search,search,True
+V0212_S00001,V0212,2026-02-04 11:59:31+00:00,5,1,5,Paid Search,Search,Mobile,/products,category,True
+V0212_S00002,V0212,2026-02-04 13:14:45+00:00,4,1,4,Referral,Referral,Tablet,/blog,content,False
+V0212_S00003,V0212,2026-02-04 15:30:36+00:00,5,1,5,Social,Social,Tablet,/blog,content,True
+V0213_S00001,V0213,2026-02-14 16:26:31+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0213_S00002,V0213,2026-02-14 17:36:59+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0213_S00003,V0213,2026-02-14 20:32:03+00:00,4,1,4,Paid Search,Search,Desktop,/blog,content,False
+V0213_S00004,V0213,2026-02-14 21:32:01+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0214_S00001,V0214,2026-02-22 23:42:05+00:00,4,1,4,Social,Social,Mobile,/products,category,False
+V0214_S00002,V0214,2026-02-23 02:21:53+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0214_S00003,V0214,2026-02-23 05:16:37+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0215_S00001,V0215,2026-01-13 23:13:13+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0215_S00002,V0215,2026-01-14 00:57:18+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0215_S00003,V0215,2026-01-21 23:29:54+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0216_S00001,V0216,2026-02-24 07:42:53+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0216_S00002,V0216,2026-02-24 09:55:20+00:00,4,1,4,Direct,Direct,Mobile,/blog,content,False
+V0217_S00001,V0217,2026-03-01 06:29:57+00:00,5,1,5,Direct,Direct,Tablet,/search,search,True
+V0217_S00002,V0217,2026-03-01 07:46:17+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0218_S00001,V0218,2026-01-01 22:55:36+00:00,2,1,2,Social,Social,Mobile,/blog,content,False
+V0218_S00002,V0218,2026-02-20 23:19:28+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0219_S00001,V0219,2026-01-31 02:40:32+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0219_S00002,V0219,2026-01-31 04:46:55+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0219_S00003,V0219,2026-01-31 05:37:17+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0219_S00004,V0219,2026-01-31 07:41:15+00:00,3,1,3,Referral,Referral,Mobile,/products,category,False
+V0219_S00005,V0219,2026-01-31 10:32:21+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0220_S00001,V0220,2026-01-28 01:35:45+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0221_S00001,V0221,2026-01-03 02:04:47+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0221_S00002,V0221,2026-01-25 19:54:02+00:00,5,1,5,Organic Search,Search,Mobile,/search,search,True
+V0221_S00003,V0221,2026-01-25 22:52:09+00:00,3,1,3,Referral,Referral,Tablet,/blog,content,False
+V0222_S00001,V0222,2026-02-07 16:10:28+00:00,3,1,3,Paid Search,Search,Desktop,/search,search,False
+V0222_S00002,V0222,2026-02-07 18:18:03+00:00,4,1,4,Direct,Direct,Tablet,/products,category,False
+V0222_S00003,V0222,2026-02-07 20:09:32+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0222_S00004,V0222,2026-02-07 21:13:10+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0223_S00001,V0223,2026-03-01 10:24:19+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0223_S00002,V0223,2026-03-01 11:53:45+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0224_S00001,V0224,2026-01-30 10:20:54+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0224_S00002,V0224,2026-01-30 12:35:03+00:00,3,1,3,Organic Search,Search,Tablet,/blog,content,False
+V0224_S00003,V0224,2026-02-27 18:03:12+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0225_S00001,V0225,2026-02-23 14:01:47+00:00,3,1,3,Organic Search,Search,Tablet,/blog,content,False
+V0225_S00002,V0225,2026-02-23 16:36:17+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0225_S00003,V0225,2026-02-24 20:00:03+00:00,5,1,5,Referral,Referral,Desktop,/,home,True
+V0225_S00004,V0225,2026-02-24 21:30:12+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0225_S00005,V0225,2026-02-25 00:03:01+00:00,3,1,3,Social,Social,Desktop,/blog,content,False
+V0225_S00006,V0225,2026-02-25 01:20:28+00:00,5,1,5,Organic Search,Search,Mobile,/blog,content,True
+V0226_S00001,V0226,2026-02-26 03:18:28+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0226_S00002,V0226,2026-02-26 04:14:31+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0227_S00001,V0227,2026-02-11 11:30:07+00:00,2,1,2,Referral,Referral,Desktop,/blog,content,False
+V0228_S00001,V0228,2026-01-28 09:53:17+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0228_S00002,V0228,2026-02-08 13:01:54+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0228_S00003,V0228,2026-02-08 15:22:32+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0228_S00004,V0228,2026-02-22 22:34:29+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0229_S00001,V0229,2026-01-27 22:40:36+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0230_S00001,V0230,2026-01-04 09:29:25+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0230_S00002,V0230,2026-02-26 05:46:57+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0230_S00003,V0230,2026-02-26 06:43:28+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0230_S00004,V0230,2026-02-26 08:29:03+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0231_S00001,V0231,2026-01-21 12:03:33+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0232_S00001,V0232,2026-02-14 14:29:45+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0232_S00002,V0232,2026-02-28 23:22:17+00:00,5,1,5,Direct,Direct,Mobile,/blog,content,True
+V0232_S00003,V0232,2026-03-01 02:21:11+00:00,3,1,3,Referral,Referral,Mobile,/products,category,False
+V0233_S00001,V0233,2026-01-27 08:14:23+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0233_S00002,V0233,2026-02-23 22:25:15+00:00,3,1,3,Social,Social,Mobile,/,home,False
+V0234_S00001,V0234,2026-01-02 01:53:09+00:00,4,1,4,Organic Search,Search,Tablet,/search,search,False
+V0234_S00002,V0234,2026-01-09 04:22:00+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0235_S00001,V0235,2026-01-16 09:43:54+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0235_S00002,V0235,2026-02-15 20:14:29+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0235_S00003,V0235,2026-02-15 22:23:44+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0235_S00004,V0235,2026-02-16 00:47:16+00:00,4,1,4,Social,Social,Desktop,/products,category,False
+V0236_S00001,V0236,2026-01-25 13:12:00+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0237_S00001,V0237,2026-01-25 17:21:52+00:00,4,1,4,Direct,Direct,Mobile,/products,category,False
+V0238_S00001,V0238,2026-02-26 07:23:40+00:00,4,1,4,Organic Search,Search,Tablet,/blog,content,True
+V0238_S00002,V0238,2026-02-26 08:16:10+00:00,3,1,3,Social,Social,Tablet,/products,category,False
+V0238_S00003,V0238,2026-02-26 10:04:00+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0238_S00004,V0238,2026-02-26 12:13:03+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0239_S00001,V0239,2026-01-02 21:02:20+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0239_S00002,V0239,2026-02-15 00:18:52+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0241_S00001,V0241,2026-01-23 03:44:28+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0241_S00002,V0241,2026-02-26 02:59:36+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0242_S00001,V0242,2026-02-05 14:46:52+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0242_S00002,V0242,2026-02-14 11:51:09+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0243_S00001,V0243,2026-01-10 00:48:43+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0243_S00002,V0243,2026-02-27 05:43:23+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0244_S00001,V0244,2026-02-13 16:46:01+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0244_S00002,V0244,2026-02-13 18:43:48+00:00,3,1,3,Referral,Referral,Tablet,/blog,content,False
+V0245_S00001,V0245,2026-01-04 08:22:55+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0245_S00002,V0245,2026-01-14 20:51:24+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0245_S00003,V0245,2026-02-14 10:29:53+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0245_S00004,V0245,2026-02-14 12:11:22+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0246_S00001,V0246,2026-02-01 13:10:08+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0246_S00002,V0246,2026-02-22 16:47:53+00:00,5,1,5,Direct,Direct,Mobile,/,home,True
+V0246_S00003,V0246,2026-02-22 18:30:09+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0246_S00004,V0246,2026-02-22 20:07:22+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0246_S00005,V0246,2026-02-22 22:52:31+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0247_S00001,V0247,2026-01-06 19:03:28+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0247_S00002,V0247,2026-01-18 02:54:07+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0247_S00003,V0247,2026-02-12 11:18:08+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0247_S00004,V0247,2026-02-16 03:29:49+00:00,4,1,4,Referral,Referral,Desktop,/,home,True
+V0247_S00005,V0247,2026-02-16 04:52:20+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0247_S00006,V0247,2026-02-16 07:14:17+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0247_S00007,V0247,2026-02-16 09:05:50+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0248_S00001,V0248,2026-02-23 10:23:11+00:00,3,1,3,Social,Social,Tablet,/blog,content,False
+V0249_S00001,V0249,2026-02-26 14:20:09+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0250_S00001,V0250,2026-01-09 11:23:53+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0251_S00001,V0251,2026-01-15 23:33:16+00:00,5,1,5,Social,Social,Desktop,/,home,True
+V0251_S00002,V0251,2026-02-14 12:53:51+00:00,4,1,4,Social,Social,Mobile,/,home,False
+V0252_S00001,V0252,2026-02-21 10:35:56+00:00,2,1,2,Social,Social,Tablet,/products,category,False
+V0252_S00002,V0252,2026-02-21 13:11:27+00:00,5,1,5,Organic Search,Search,Mobile,/blog,content,True
+V0252_S00003,V0252,2026-02-27 00:26:08+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0252_S00004,V0252,2026-02-27 01:52:12+00:00,5,1,5,Social,Social,Tablet,/search,search,True
+V0253_S00001,V0253,2026-02-18 18:58:47+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0253_S00002,V0253,2026-02-22 01:26:03+00:00,3,1,3,Organic Search,Search,Desktop,/blog,content,False
+V0253_S00003,V0253,2026-02-22 02:59:05+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0254_S00001,V0254,2026-01-16 22:07:48+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0254_S00002,V0254,2026-01-16 23:24:15+00:00,2,1,2,Direct,Direct,Tablet,/blog,content,False
+V0254_S00003,V0254,2026-02-23 18:28:56+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0254_S00004,V0254,2026-02-23 21:15:46+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0255_S00001,V0255,2026-01-20 01:35:25+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0255_S00002,V0255,2026-01-20 02:25:25+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0255_S00003,V0255,2026-02-23 11:59:57+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0255_S00004,V0255,2026-02-23 13:32:45+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0255_S00005,V0255,2026-02-23 14:51:27+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0256_S00001,V0256,2026-01-01 13:15:59+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0256_S00002,V0256,2026-01-01 22:51:13+00:00,3,1,3,Paid Search,Search,Desktop,/products,category,False
+V0257_S00001,V0257,2026-02-23 23:12:16+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0257_S00002,V0257,2026-02-24 01:24:06+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0257_S00003,V0257,2026-02-24 03:52:18+00:00,5,1,5,Referral,Referral,Desktop,/products,category,True
+V0258_S00001,V0258,2026-02-09 17:35:52+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0258_S00002,V0258,2026-02-09 19:06:43+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0258_S00003,V0258,2026-02-14 09:17:42+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0259_S00001,V0259,2026-02-16 12:45:04+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0259_S00002,V0259,2026-02-23 18:04:49+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0259_S00003,V0259,2026-02-23 19:34:29+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0259_S00004,V0259,2026-02-26 19:49:16+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0260_S00001,V0260,2026-01-01 15:40:00+00:00,3,1,3,Social,Social,Tablet,/search,search,False
+V0260_S00002,V0260,2026-02-05 13:08:58+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0262_S00001,V0262,2026-01-20 03:06:49+00:00,5,1,5,Paid Search,Search,Desktop,/search,search,True
+V0262_S00002,V0262,2026-01-22 16:39:38+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0262_S00003,V0262,2026-02-05 12:02:14+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0264_S00001,V0264,2026-02-15 06:23:41+00:00,3,1,3,Paid Search,Search,Mobile,/search,search,False
+V0265_S00001,V0265,2026-01-27 13:16:21+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0265_S00002,V0265,2026-03-01 06:09:17+00:00,4,1,4,Referral,Referral,Tablet,/,home,False
+V0265_S00003,V0265,2026-03-01 08:54:23+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0265_S00004,V0265,2026-03-01 11:38:31+00:00,4,1,4,Organic Search,Search,Tablet,/products,category,False
+V0266_S00001,V0266,2026-01-11 19:51:46+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0267_S00001,V0267,2026-01-20 18:17:18+00:00,5,1,5,Organic Search,Search,Desktop,/products,category,True
+V0268_S00001,V0268,2026-02-24 18:17:57+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0268_S00002,V0268,2026-02-24 20:14:32+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0268_S00003,V0268,2026-02-24 22:10:01+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0269_S00001,V0269,2026-01-06 13:36:55+00:00,4,1,4,Social,Social,Unknown,/search,search,False
+V0269_S00002,V0269,2026-02-18 19:48:07+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0269_S00003,V0269,2026-02-18 22:22:56+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0269_S00004,V0269,2026-02-19 00:56:02+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0270_S00001,V0270,2026-02-16 21:25:33+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0270_S00002,V0270,2026-02-16 22:37:58+00:00,5,1,5,Paid Search,Search,Desktop,/products,category,True
+V0270_S00003,V0270,2026-02-16 23:38:17+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0270_S00004,V0270,2026-02-18 18:55:47+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0271_S00001,V0271,2026-01-04 13:13:58+00:00,4,1,4,Referral,Referral,Desktop,/search,search,False
+V0271_S00002,V0271,2026-01-28 13:56:27+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0272_S00001,V0272,2026-02-24 04:05:15+00:00,4,1,4,Organic Search,Search,Tablet,/products,category,False
+V0272_S00002,V0272,2026-02-24 05:45:12+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0272_S00003,V0272,2026-02-24 07:21:36+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0273_S00001,V0273,2026-02-19 14:41:34+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0273_S00002,V0273,2026-02-19 17:09:27+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0273_S00003,V0273,2026-02-19 20:04:34+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0273_S00004,V0273,2026-02-28 04:30:16+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0273_S00005,V0273,2026-02-28 05:49:45+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0273_S00006,V0273,2026-02-28 07:05:05+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0274_S00001,V0274,2026-02-18 05:31:23+00:00,3,1,3,Paid Search,Search,Desktop,/,home,False
+V0274_S00002,V0274,2026-02-18 08:14:17+00:00,3,1,3,Paid Search,Search,Tablet,/,home,False
+V0274_S00003,V0274,2026-02-18 09:54:31+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0274_S00004,V0274,2026-02-18 12:46:06+00:00,2,1,2,Referral,Referral,Desktop,/search,search,False
+V0274_S00005,V0274,2026-02-18 15:45:42+00:00,3,1,3,Paid Search,Search,Mobile,/search,search,False
+V0275_S00001,V0275,2026-01-09 06:59:30+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0275_S00002,V0275,2026-01-10 07:14:17+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0276_S00001,V0276,2026-02-17 07:11:10+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0276_S00002,V0276,2026-02-17 08:05:29+00:00,4,1,4,Referral,Referral,Desktop,/products,category,False
+V0277_S00001,V0277,2026-01-27 07:36:57+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0277_S00002,V0277,2026-02-03 00:28:10+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0277_S00003,V0277,2026-02-03 01:27:55+00:00,3,1,3,Direct,Direct,Mobile,/blog,content,False
+V0278_S00001,V0278,2026-01-03 02:33:25+00:00,3,1,3,Paid Search,Search,Tablet,/,home,False
+V0278_S00002,V0278,2026-02-04 08:39:27+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0278_S00003,V0278,2026-03-01 13:27:49+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0279_S00001,V0279,2026-01-07 19:19:26+00:00,5,1,5,Organic Search,Search,Mobile,/,home,True
+V0279_S00002,V0279,2026-01-15 19:11:58+00:00,4,1,4,Paid Search,Search,Tablet,/,home,False
+V0280_S00001,V0280,2026-01-22 09:14:06+00:00,2,0,2,Direct,Direct,Mobile,/products,category,False
+V0280_S00002,V0280,2026-01-24 14:19:54+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0280_S00003,V0280,2026-01-24 17:21:16+00:00,4,1,4,Social,Social,Desktop,/blog,content,False
+V0280_S00004,V0280,2026-02-06 18:14:49+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0281_S00001,V0281,2026-02-14 04:25:46+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0281_S00002,V0281,2026-02-14 07:03:10+00:00,4,1,4,Direct,Direct,Mobile,/products,category,False
+V0282_S00001,V0282,2026-01-15 18:23:25+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0282_S00002,V0282,2026-02-11 16:22:05+00:00,5,1,5,Paid Search,Search,Mobile,/search,search,True
+V0282_S00003,V0282,2026-02-24 15:20:21+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0283_S00001,V0283,2026-01-26 04:55:29+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0283_S00002,V0283,2026-01-28 17:48:47+00:00,4,1,4,Direct,Direct,Mobile,/,home,False
+V0283_S00003,V0283,2026-01-28 20:36:30+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0283_S00004,V0283,2026-01-28 22:56:48+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0283_S00005,V0283,2026-01-28 23:45:40+00:00,5,1,5,Paid Search,Search,Desktop,/blog,content,True
+V0284_S00001,V0284,2026-02-01 02:18:45+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0284_S00002,V0284,2026-02-01 04:39:52+00:00,5,1,5,Referral,Referral,Desktop,/,home,True
+V0284_S00003,V0284,2026-02-11 17:27:26+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0285_S00001,V0285,2026-01-04 17:20:02+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0285_S00002,V0285,2026-02-26 14:37:27+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0285_S00003,V0285,2026-02-26 15:46:53+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0285_S00004,V0285,2026-02-26 17:07:33+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0286_S00001,V0286,2026-01-30 01:18:13+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0286_S00002,V0286,2026-01-30 02:26:14+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0287_S00001,V0287,2026-02-17 06:02:58+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0287_S00002,V0287,2026-02-17 08:36:09+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0287_S00003,V0287,2026-02-17 10:40:30+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0289_S00001,V0289,2026-02-18 14:56:39+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0289_S00002,V0289,2026-02-18 17:03:33+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0289_S00003,V0289,2026-02-18 19:35:35+00:00,5,1,5,Organic Search,Search,Mobile,/,home,True
+V0289_S00004,V0289,2026-02-18 21:58:53+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0289_S00005,V0289,2026-02-18 23:37:54+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0290_S00001,V0290,2026-01-08 03:37:56+00:00,4,1,4,Organic Search,Search,Tablet,/blog,content,False
+V0290_S00002,V0290,2026-01-21 04:39:10+00:00,2,1,2,Paid Search,Search,Tablet,/,home,False
+V0290_S00003,V0290,2026-01-21 05:52:55+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0291_S00001,V0291,2026-01-17 06:36:00+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0291_S00002,V0291,2026-01-25 19:11:06+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0291_S00003,V0291,2026-01-25 20:53:47+00:00,2,1,2,Organic Search,Search,Tablet,/search,search,False
+V0291_S00004,V0291,2026-01-25 22:54:17+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0292_S00001,V0292,2026-02-11 18:11:48+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0292_S00002,V0292,2026-02-11 22:22:00+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0292_S00003,V0292,2026-02-12 00:23:11+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0292_S00004,V0292,2026-02-22 00:08:25+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0293_S00001,V0293,2026-01-15 06:54:34+00:00,4,1,4,Organic Search,Search,Mobile,/,home,False
+V0293_S00002,V0293,2026-01-24 00:45:52+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0293_S00003,V0293,2026-03-01 11:16:25+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0294_S00001,V0294,2026-02-10 05:58:21+00:00,3,1,3,Paid Search,Search,Desktop,/products,category,False
+V0294_S00002,V0294,2026-02-10 08:35:03+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0294_S00003,V0294,2026-02-10 10:00:45+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0295_S00001,V0295,2026-02-16 00:07:06+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0295_S00002,V0295,2026-02-24 18:16:42+00:00,4,1,4,Referral,Referral,Tablet,/search,search,False
+V0295_S00003,V0295,2026-02-24 19:26:36+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0296_S00001,V0296,2026-02-18 00:50:55+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0296_S00002,V0296,2026-02-18 01:41:05+00:00,1,1,1,Other,Other,Desktop,/blog,content,False
+V0296_S00003,V0296,2026-02-18 04:07:17+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0296_S00004,V0296,2026-02-18 05:51:03+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0297_S00001,V0297,2026-01-11 01:12:20+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0298_S00001,V0298,2026-01-24 23:06:16+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0298_S00002,V0298,2026-01-25 00:14:41+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0298_S00003,V0298,2026-02-04 15:34:21+00:00,3,1,3,Paid Search,Search,Desktop,/search,search,False
+V0299_S00001,V0299,2026-02-21 21:19:16+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0300_S00001,V0300,2026-02-21 13:37:51+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0300_S00002,V0300,2026-02-24 13:06:08+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0301_S00001,V0301,2026-01-07 16:06:59+00:00,4,1,4,Paid Search,Search,Tablet,/blog,content,False
+V0301_S00002,V0301,2026-02-06 06:36:51+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0302_S00001,V0302,2026-02-24 13:03:53+00:00,1,1,1,Direct,Direct,Tablet,/unknown,unknown,False
+V0302_S00002,V0302,2026-02-24 14:36:52+00:00,2,1,2,Paid Search,Search,Tablet,/,home,False
+V0302_S00003,V0302,2026-02-24 17:02:44+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0303_S00001,V0303,2026-01-27 02:57:18+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0303_S00002,V0303,2026-01-27 05:27:53+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0303_S00003,V0303,2026-01-31 09:53:40+00:00,3,1,3,Social,Social,Mobile,/,home,False
+V0303_S00004,V0303,2026-01-31 12:13:06+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0303_S00005,V0303,2026-01-31 13:32:59+00:00,2,1,2,Referral,Referral,Desktop,/search,search,False
+V0304_S00001,V0304,2026-01-31 23:49:25+00:00,5,1,5,Referral,Referral,Tablet,/search,search,True
+V0305_S00001,V0305,2026-02-25 01:07:05+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0305_S00002,V0305,2026-02-25 03:25:36+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0305_S00003,V0305,2026-02-25 04:26:32+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0305_S00004,V0305,2026-02-25 06:30:46+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0306_S00001,V0306,2026-01-13 05:07:40+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0306_S00002,V0306,2026-02-25 02:12:13+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0306_S00003,V0306,2026-02-25 04:53:28+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0306_S00004,V0306,2026-02-25 07:59:53+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0306_S00005,V0306,2026-02-25 10:20:37+00:00,3,1,3,Social,Social,Tablet,/products,category,False
+V0306_S00006,V0306,2026-02-25 11:16:00+00:00,2,1,2,Direct,Direct,Desktop,/blog,content,False
+V0307_S00001,V0307,2026-02-06 23:13:41+00:00,5,1,5,Social,Social,Tablet,/search,search,True
+V0307_S00002,V0307,2026-02-14 13:18:53+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0307_S00003,V0307,2026-02-14 15:10:01+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0307_S00004,V0307,2026-02-23 23:26:13+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0307_S00005,V0307,2026-02-24 00:28:17+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0308_S00001,V0308,2026-01-15 07:21:31+00:00,5,1,5,Direct,Direct,Tablet,/products,category,True
+V0308_S00002,V0308,2026-01-19 13:09:46+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0308_S00003,V0308,2026-01-19 15:13:38+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0309_S00001,V0309,2026-01-27 22:35:31+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0309_S00002,V0309,2026-02-16 16:12:09+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0309_S00003,V0309,2026-02-16 19:10:51+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0309_S00004,V0309,2026-02-16 20:35:41+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0310_S00001,V0310,2026-01-06 04:16:53+00:00,4,1,4,Direct,Direct,Desktop,/,home,False
+V0310_S00002,V0310,2026-02-14 20:22:51+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0310_S00003,V0310,2026-02-14 21:56:16+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0310_S00004,V0310,2026-02-14 23:49:10+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0310_S00005,V0310,2026-02-15 01:37:51+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0310_S00006,V0310,2026-02-15 03:03:58+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0311_S00001,V0311,2026-01-07 19:11:49+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0312_S00001,V0312,2026-01-30 22:20:42+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0312_S00002,V0312,2026-01-30 23:48:09+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0313_S00001,V0313,2026-01-11 11:57:04+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0313_S00002,V0313,2026-02-17 00:20:48+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0313_S00003,V0313,2026-02-17 02:36:28+00:00,4,1,4,Referral,Referral,Mobile,/blog,content,False
+V0313_S00004,V0313,2026-02-17 04:27:10+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0313_S00005,V0313,2026-03-01 07:23:49+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0314_S00001,V0314,2026-01-26 21:20:12+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0314_S00002,V0314,2026-01-26 22:18:50+00:00,4,1,4,Organic Search,Search,Mobile,/products,category,False
+V0315_S00001,V0315,2026-02-06 22:35:04+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0315_S00002,V0315,2026-02-15 05:24:37+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0315_S00003,V0315,2026-02-15 06:48:21+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0315_S00004,V0315,2026-02-15 07:39:07+00:00,4,1,4,Social,Social,Mobile,/search,search,False
+V0316_S00001,V0316,2026-01-17 12:17:26+00:00,4,1,4,Social,Social,Mobile,/products,category,False
+V0316_S00002,V0316,2026-01-29 14:01:42+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0316_S00003,V0316,2026-02-17 10:14:40+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0317_S00001,V0317,2026-02-20 04:49:56+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0317_S00002,V0317,2026-02-20 06:02:15+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0318_S00001,V0318,2026-01-06 17:29:51+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0319_S00001,V0319,2026-01-31 16:01:29+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0319_S00002,V0319,2026-02-19 04:03:41+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0320_S00001,V0320,2026-02-28 14:22:35+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0320_S00002,V0320,2026-02-28 16:07:56+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0321_S00001,V0321,2026-02-24 06:25:40+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0321_S00002,V0321,2026-02-24 08:56:44+00:00,3,1,3,Organic Search,Search,Desktop,/,home,False
+V0321_S00003,V0321,2026-02-25 09:18:25+00:00,4,1,4,Direct,Direct,Mobile,/products,category,False
+V0322_S00001,V0322,2026-01-08 00:20:27+00:00,1,1,1,Direct,Direct,Tablet,/products,category,False
+V0322_S00002,V0322,2026-02-09 09:54:17+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0323_S00001,V0323,2026-02-23 15:24:43+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0323_S00002,V0323,2026-02-23 18:05:18+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0323_S00003,V0323,2026-02-23 20:23:47+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0323_S00004,V0323,2026-02-23 22:08:20+00:00,4,1,4,Paid Search,Search,Mobile,/blog,content,False
+V0324_S00001,V0324,2026-01-10 10:09:55+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0324_S00002,V0324,2026-01-17 20:43:04+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0324_S00003,V0324,2026-02-13 02:08:59+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0324_S00004,V0324,2026-02-13 05:01:03+00:00,2,1,2,Social,Social,Tablet,/products,category,False
+V0325_S00001,V0325,2026-01-09 13:12:23+00:00,3,1,3,Social,Social,Mobile,/,home,False
+V0325_S00002,V0325,2026-01-12 19:10:37+00:00,2,0,2,Referral,Referral,Desktop,/products,category,False
+V0325_S00003,V0325,2026-01-18 06:39:34+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0325_S00004,V0325,2026-02-08 01:22:42+00:00,3,1,3,Social,Social,Tablet,/products,category,False
+V0326_S00001,V0326,2026-02-23 05:00:48+00:00,5,1,5,Direct,Direct,Mobile,/blog,content,True
+V0326_S00002,V0326,2026-02-23 06:29:05+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0326_S00003,V0326,2026-02-23 07:26:51+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0327_S00001,V0327,2026-02-25 02:12:10+00:00,4,1,4,Organic Search,Search,Mobile,/products,category,False
+V0327_S00002,V0327,2026-02-25 05:04:33+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0327_S00003,V0327,2026-02-27 17:23:29+00:00,4,1,4,Organic Search,Search,Desktop,/search,search,False
+V0327_S00004,V0327,2026-02-27 20:14:17+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0327_S00005,V0327,2026-02-27 21:20:15+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0328_S00001,V0328,2026-01-18 02:40:02+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0328_S00002,V0328,2026-01-20 17:09:41+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0329_S00001,V0329,2026-01-18 14:15:09+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0329_S00002,V0329,2026-01-18 16:13:54+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0329_S00003,V0329,2026-01-18 23:01:37+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0329_S00004,V0329,2026-02-14 14:57:08+00:00,3,1,3,Social,Social,Desktop,/products,category,False
+V0329_S00005,V0329,2026-02-14 17:29:34+00:00,5,1,5,Social,Social,Desktop,/blog,content,True
+V0330_S00001,V0330,2026-02-19 16:29:07+00:00,3,0,3,Direct,Direct,Mobile,/products,category,False
+V0330_S00002,V0330,2026-02-19 18:56:09+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0330_S00003,V0330,2026-02-19 20:51:20+00:00,4,1,4,Direct,Direct,Desktop,/,home,False
+V0330_S00004,V0330,2026-02-19 23:40:55+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0331_S00001,V0331,2026-01-11 21:30:48+00:00,2,1,2,Direct,Direct,Tablet,/blog,content,False
+V0331_S00002,V0331,2026-02-25 23:30:22+00:00,3,1,3,Organic Search,Search,Desktop,/,home,False
+V0331_S00003,V0331,2026-02-26 01:53:04+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0332_S00001,V0332,2026-01-17 05:32:11+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0332_S00002,V0332,2026-02-14 13:34:29+00:00,3,1,3,Social,Social,Tablet,/,home,False
+V0332_S00003,V0332,2026-02-14 14:53:06+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0332_S00004,V0332,2026-02-18 07:54:21+00:00,4,1,4,Organic Search,Search,Tablet,/,home,False
+V0332_S00005,V0332,2026-02-18 10:06:14+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0332_S00006,V0332,2026-02-18 12:15:44+00:00,5,1,5,Social,Social,Tablet,/,home,True
+V0332_S00007,V0332,2026-02-18 14:31:49+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0332_S00008,V0332,2026-02-18 15:54:22+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0333_S00001,V0333,2026-02-25 15:38:25+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0333_S00002,V0333,2026-02-25 18:37:20+00:00,5,1,5,Social,Social,Desktop,/products,category,True
+V0333_S00003,V0333,2026-02-25 20:05:20+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0333_S00004,V0333,2026-02-25 21:36:25+00:00,4,1,4,Paid Search,Search,Mobile,/blog,content,False
+V0334_S00001,V0334,2026-02-25 16:17:23+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0334_S00002,V0334,2026-02-25 19:00:36+00:00,3,1,3,Paid Search,Search,Mobile,/search,search,False
+V0334_S00003,V0334,2026-02-25 21:52:29+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0334_S00004,V0334,2026-02-25 22:57:16+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0334_S00005,V0334,2026-02-26 00:57:17+00:00,2,1,2,Social,Social,Mobile,/search,search,False
+V0335_S00001,V0335,2026-01-21 15:27:32+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0335_S00002,V0335,2026-01-25 10:29:43+00:00,5,1,5,Referral,Referral,Mobile,/search,search,True
+V0335_S00003,V0335,2026-02-21 06:09:26+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0336_S00001,V0336,2026-01-09 07:31:34+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0336_S00002,V0336,2026-01-23 21:13:22+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0336_S00003,V0336,2026-02-19 23:33:23+00:00,1,1,1,Paid Search,Search,Desktop,/search,search,False
+V0336_S00004,V0336,2026-02-20 01:36:22+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0337_S00001,V0337,2026-01-14 17:09:51+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0338_S00001,V0338,2026-02-02 02:17:19+00:00,4,1,4,Referral,Referral,Tablet,/search,search,False
+V0338_S00002,V0338,2026-02-02 03:12:34+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0339_S00001,V0339,2026-01-30 05:19:42+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0339_S00002,V0339,2026-01-30 07:32:02+00:00,4,1,4,Referral,Referral,Unknown,/,home,False
+V0339_S00003,V0339,2026-02-20 22:41:25+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0339_S00004,V0339,2026-02-21 00:41:48+00:00,4,1,4,Organic Search,Search,Mobile,/,home,False
+V0340_S00001,V0340,2026-01-22 12:20:51+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0340_S00002,V0340,2026-02-24 03:04:21+00:00,5,1,5,Organic Search,Search,Tablet,/blog,content,True
+V0340_S00003,V0340,2026-02-24 05:49:07+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0341_S00001,V0341,2026-02-05 01:06:05+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0341_S00002,V0341,2026-02-05 04:06:21+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0342_S00001,V0342,2026-01-01 03:32:26+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0342_S00002,V0342,2026-02-03 08:04:26+00:00,3,1,3,Referral,Referral,Mobile,/,home,False
+V0342_S00003,V0342,2026-02-03 10:15:44+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0342_S00004,V0342,2026-02-16 12:05:48+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0342_S00005,V0342,2026-02-16 14:11:42+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0342_S00006,V0342,2026-02-16 15:51:21+00:00,4,1,4,Social,Social,Desktop,/search,search,True
+V0343_S00001,V0343,2026-01-13 11:11:51+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0343_S00002,V0343,2026-02-14 06:04:44+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0344_S00001,V0344,2026-01-01 22:28:10+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0344_S00002,V0344,2026-02-17 01:52:15+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0346_S00001,V0346,2026-02-13 10:07:59+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0346_S00002,V0346,2026-02-17 22:51:26+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0346_S00003,V0346,2026-02-25 00:19:36+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0346_S00004,V0346,2026-02-25 01:19:26+00:00,4,1,4,Organic Search,Search,Tablet,/,home,False
+V0347_S00001,V0347,2026-02-21 18:47:28+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0347_S00002,V0347,2026-02-21 21:01:12+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0347_S00003,V0347,2026-02-21 21:57:17+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0348_S00001,V0348,2026-02-24 18:55:30+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0348_S00002,V0348,2026-02-24 19:58:03+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0348_S00003,V0348,2026-02-24 21:12:03+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0349_S00001,V0349,2026-01-08 17:33:29+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0349_S00002,V0349,2026-02-20 12:07:17+00:00,1,1,1,Paid Search,Search,Desktop,/search,search,False
+V0349_S00003,V0349,2026-02-20 14:44:26+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0349_S00004,V0349,2026-02-20 16:42:46+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0349_S00005,V0349,2026-02-20 19:06:25+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0350_S00001,V0350,2026-01-13 22:48:30+00:00,4,1,4,Other,Other,Tablet,/blog,content,False
+V0350_S00002,V0350,2026-01-26 15:44:37+00:00,4,1,4,Social,Social,Desktop,/products,category,False
+V0351_S00001,V0351,2026-02-27 16:43:38+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0351_S00002,V0351,2026-02-27 19:36:20+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0351_S00003,V0351,2026-02-27 20:30:36+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0351_S00004,V0351,2026-02-27 21:33:03+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0351_S00005,V0351,2026-02-27 23:33:05+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0352_S00001,V0352,2026-02-27 23:17:45+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0352_S00002,V0352,2026-02-28 01:12:24+00:00,4,1,4,Social,Social,Tablet,/,home,False
+V0353_S00001,V0353,2026-01-29 07:57:53+00:00,5,1,5,Organic Search,Search,Tablet,/search,search,True
+V0353_S00002,V0353,2026-01-29 10:34:33+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0353_S00003,V0353,2026-02-28 16:51:32+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0354_S00001,V0354,2026-02-26 22:08:37+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0354_S00002,V0354,2026-02-26 23:16:13+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0355_S00001,V0355,2026-02-16 14:28:07+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0355_S00002,V0355,2026-02-16 16:40:04+00:00,3,1,3,Paid Search,Search,Desktop,/blog,content,False
+V0355_S00003,V0355,2026-02-16 18:40:15+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0356_S00001,V0356,2026-02-14 10:10:55+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0356_S00002,V0356,2026-02-14 10:57:07+00:00,5,1,5,Referral,Referral,Tablet,/,home,True
+V0356_S00003,V0356,2026-02-14 11:50:37+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0357_S00001,V0357,2026-01-28 16:15:41+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0357_S00002,V0357,2026-02-26 03:32:43+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0357_S00003,V0357,2026-03-01 06:42:05+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0357_S00004,V0357,2026-03-01 09:46:21+00:00,1,0,1,Paid Search,Search,Mobile,/product/101,product,False
+V0358_S00001,V0358,2026-02-21 19:56:50+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0358_S00002,V0358,2026-02-21 21:57:28+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0358_S00003,V0358,2026-03-01 12:12:55+00:00,5,1,5,Organic Search,Search,Desktop,/blog,content,True
+V0358_S00004,V0358,2026-03-01 14:58:55+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0359_S00001,V0359,2026-01-30 06:50:21+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0359_S00002,V0359,2026-02-05 14:23:30+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0360_S00001,V0360,2026-01-28 10:46:40+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0361_S00001,V0361,2026-02-27 10:46:27+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0361_S00002,V0361,2026-02-27 11:41:06+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0361_S00003,V0361,2026-02-27 13:33:32+00:00,4,1,4,Referral,Referral,Desktop,/products,category,False
+V0361_S00004,V0361,2026-02-27 16:09:06+00:00,5,1,5,Paid Search,Search,Tablet,/products,category,True
+V0362_S00001,V0362,2026-02-12 13:29:28+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0362_S00002,V0362,2026-02-22 12:50:54+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0362_S00003,V0362,2026-02-22 14:39:57+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0363_S00001,V0363,2026-02-08 22:54:46+00:00,2,1,2,Direct,Direct,Desktop,/blog,content,False
+V0363_S00002,V0363,2026-02-09 01:24:12+00:00,4,1,4,Paid Search,Search,Tablet,/blog,content,False
+V0364_S00001,V0364,2026-02-08 16:54:09+00:00,5,1,5,Referral,Referral,Tablet,/products,category,True
+V0364_S00002,V0364,2026-02-08 19:55:06+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0365_S00001,V0365,2026-01-20 11:22:04+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0366_S00001,V0366,2026-02-09 19:06:30+00:00,3,1,3,Direct,Direct,Mobile,/,home,False
+V0366_S00002,V0366,2026-02-09 21:09:36+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0366_S00003,V0366,2026-02-09 22:00:55+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0366_S00004,V0366,2026-02-10 00:33:44+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0366_S00005,V0366,2026-02-12 19:31:26+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0367_S00001,V0367,2026-02-24 02:10:27+00:00,4,1,4,Social,Social,Desktop,/blog,content,False
+V0367_S00002,V0367,2026-02-24 04:17:12+00:00,4,1,4,Referral,Referral,Tablet,/blog,content,False
+V0367_S00003,V0367,2026-02-24 07:18:47+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0367_S00004,V0367,2026-02-24 08:44:52+00:00,1,1,1,Social,Social,Desktop,/blog,content,False
+V0368_S00001,V0368,2026-02-11 15:57:45+00:00,4,1,4,Referral,Referral,Tablet,/products,category,False
+V0368_S00002,V0368,2026-02-11 18:08:12+00:00,4,1,4,Social,Social,Mobile,/blog,content,False
+V0368_S00003,V0368,2026-02-24 04:20:38+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0369_S00001,V0369,2026-02-18 09:14:16+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0369_S00002,V0369,2026-02-18 11:42:09+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0369_S00003,V0369,2026-02-19 13:57:31+00:00,2,1,2,Organic Search,Search,Tablet,/search,search,False
+V0370_S00001,V0370,2026-01-17 02:49:04+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0371_S00001,V0371,2026-02-16 19:38:19+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0372_S00001,V0372,2026-01-08 03:14:25+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0372_S00002,V0372,2026-01-20 20:28:38+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0373_S00001,V0373,2026-01-26 06:15:33+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0373_S00002,V0373,2026-02-16 17:23:35+00:00,5,1,5,Social,Social,Tablet,/blog,content,True
+V0373_S00003,V0373,2026-02-16 20:06:53+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0374_S00001,V0374,2026-02-21 23:11:07+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0374_S00002,V0374,2026-02-22 01:33:35+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0375_S00001,V0375,2026-01-29 21:31:13+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0375_S00002,V0375,2026-01-29 22:47:17+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0375_S00003,V0375,2026-01-30 00:55:48+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0376_S00001,V0376,2026-02-19 18:49:31+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0376_S00002,V0376,2026-02-19 19:54:38+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0377_S00001,V0377,2026-02-26 10:14:41+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0377_S00002,V0377,2026-02-26 11:22:24+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0378_S00001,V0378,2026-02-27 12:57:15+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0378_S00002,V0378,2026-02-27 15:21:02+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0378_S00003,V0378,2026-02-27 16:24:38+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0378_S00004,V0378,2026-02-27 17:55:06+00:00,3,1,3,Organic Search,Search,Desktop,/blog,content,False
+V0378_S00005,V0378,2026-02-28 02:26:48+00:00,5,1,5,Paid Search,Search,Tablet,/products,category,True
+V0379_S00001,V0379,2026-01-15 01:27:16+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0379_S00002,V0379,2026-01-15 02:23:53+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0379_S00003,V0379,2026-01-18 13:41:03+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0380_S00001,V0380,2026-01-02 20:31:46+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0380_S00002,V0380,2026-02-06 16:07:21+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0381_S00001,V0381,2026-01-19 14:31:09+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0382_S00001,V0382,2026-02-06 22:27:56+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0382_S00002,V0382,2026-02-06 23:41:21+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0382_S00003,V0382,2026-02-28 17:12:22+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0382_S00004,V0382,2026-02-28 20:09:46+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0384_S00001,V0384,2026-02-08 21:34:48+00:00,3,1,3,Organic Search,Search,Mobile,/products,category,False
+V0384_S00002,V0384,2026-02-14 08:36:45+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0385_S00001,V0385,2026-01-11 02:33:12+00:00,5,1,5,Direct,Direct,Mobile,/search,search,True
+V0385_S00002,V0385,2026-02-27 07:33:41+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0385_S00003,V0385,2026-02-27 09:38:54+00:00,3,1,3,Paid Search,Search,Mobile,/,home,False
+V0386_S00001,V0386,2026-02-28 07:38:39+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0386_S00002,V0386,2026-02-28 10:42:35+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0386_S00003,V0386,2026-02-28 12:23:10+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0386_S00004,V0386,2026-02-28 14:22:11+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0386_S00005,V0386,2026-02-28 16:50:52+00:00,4,1,4,Social,Social,Desktop,/products,category,False
+V0386_S00006,V0386,2026-02-28 18:48:12+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0387_S00001,V0387,2026-02-03 08:29:01+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0387_S00002,V0387,2026-02-19 13:09:59+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0387_S00003,V0387,2026-02-19 16:05:02+00:00,5,1,5,Social,Social,Mobile,/,home,True
+V0388_S00001,V0388,2026-02-25 20:45:12+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0388_S00002,V0388,2026-02-25 23:01:50+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0388_S00003,V0388,2026-02-26 01:45:18+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0388_S00004,V0388,2026-03-01 05:34:35+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0388_S00005,V0388,2026-03-01 07:46:22+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0389_S00001,V0389,2026-02-13 03:55:42+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0389_S00002,V0389,2026-02-13 04:51:38+00:00,2,1,2,Organic Search,Search,Tablet,/search,search,False
+V0390_S00001,V0390,2026-02-15 21:39:23+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0390_S00002,V0390,2026-02-15 23:25:44+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0390_S00003,V0390,2026-02-16 00:24:01+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0391_S00001,V0391,2026-01-24 06:23:13+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0391_S00002,V0391,2026-02-16 01:36:47+00:00,2,1,2,Organic Search,Search,Desktop,/blog,content,False
+V0391_S00003,V0391,2026-02-16 02:49:01+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0392_S00001,V0392,2026-01-04 10:25:01+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0393_S00001,V0393,2026-02-15 09:58:11+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0394_S00001,V0394,2026-02-28 22:29:45+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0394_S00002,V0394,2026-03-01 00:53:40+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0394_S00003,V0394,2026-03-01 02:36:41+00:00,4,1,4,Referral,Referral,Desktop,/blog,content,False
+V0394_S00004,V0394,2026-03-01 04:24:52+00:00,4,0,4,Direct,Direct,Mobile,/product/105,product,True
+V0395_S00001,V0395,2026-02-08 06:20:36+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0395_S00002,V0395,2026-02-26 11:52:35+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0395_S00003,V0395,2026-02-26 12:50:57+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0395_S00004,V0395,2026-02-26 14:19:36+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0396_S00001,V0396,2026-01-04 05:34:49+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0396_S00002,V0396,2026-01-24 00:25:58+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0396_S00003,V0396,2026-01-24 02:10:46+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0396_S00004,V0396,2026-02-24 19:05:11+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0396_S00005,V0396,2026-02-24 20:16:42+00:00,4,1,4,Organic Search,Search,Mobile,/blog,content,False
+V0396_S00006,V0396,2026-02-24 22:20:05+00:00,2,1,2,Organic Search,Search,Tablet,/,home,False
+V0396_S00007,V0396,2026-02-24 23:59:57+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0397_S00001,V0397,2026-02-26 01:00:40+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0397_S00002,V0397,2026-02-26 03:14:09+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0397_S00003,V0397,2026-02-26 05:06:02+00:00,3,1,3,Paid Search,Search,Tablet,/blog,content,False
+V0398_S00001,V0398,2026-02-13 23:40:22+00:00,5,1,5,Paid Search,Search,Desktop,/blog,content,True
+V0398_S00002,V0398,2026-02-14 01:42:53+00:00,4,1,4,Social,Social,Mobile,/search,search,False
+V0400_S00001,V0400,2026-01-18 05:30:09+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0401_S00001,V0401,2026-02-24 19:23:01+00:00,5,1,5,Organic Search,Search,Tablet,/,home,True
+V0401_S00002,V0401,2026-02-24 21:50:50+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0401_S00003,V0401,2026-02-25 00:16:39+00:00,5,1,5,Referral,Referral,Mobile,/search,search,True
+V0401_S00004,V0401,2026-02-25 01:20:38+00:00,3,1,3,Direct,Direct,Desktop,/blog,content,False
+V0401_S00005,V0401,2026-02-25 02:26:18+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0401_S00006,V0401,2026-02-25 05:07:45+00:00,3,1,3,Social,Social,Mobile,/,home,False
+V0401_S00007,V0401,2026-02-25 07:16:00+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0402_S00001,V0402,2026-02-07 03:54:21+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0402_S00002,V0402,2026-02-07 05:51:06+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0402_S00003,V0402,2026-02-07 08:31:56+00:00,5,1,5,Organic Search,Search,Mobile,/blog,content,True
+V0403_S00001,V0403,2026-01-03 02:52:00+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0403_S00002,V0403,2026-01-18 15:53:05+00:00,5,1,5,Referral,Referral,Tablet,/search,search,True
+V0403_S00003,V0403,2026-02-08 21:21:14+00:00,2,1,2,Paid Search,Search,Desktop,/search,search,False
+V0403_S00004,V0403,2026-02-16 18:24:24+00:00,3,1,3,Referral,Referral,Mobile,/,home,False
+V0404_S00001,V0404,2026-01-05 20:13:25+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0404_S00002,V0404,2026-02-25 23:25:08+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0404_S00003,V0404,2026-02-26 02:29:41+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0404_S00004,V0404,2026-02-26 04:05:27+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0404_S00005,V0404,2026-02-26 06:56:20+00:00,3,1,3,Social,Social,Tablet,/blog,content,False
+V0405_S00001,V0405,2026-01-24 10:13:57+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0405_S00002,V0405,2026-01-24 11:32:18+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0406_S00001,V0406,2026-02-16 19:27:57+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0406_S00002,V0406,2026-02-16 20:36:51+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0406_S00003,V0406,2026-02-16 23:17:24+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0407_S00001,V0407,2026-02-19 14:49:09+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0407_S00002,V0407,2026-02-19 15:58:35+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0408_S00001,V0408,2026-01-15 07:46:04+00:00,2,1,2,Organic Search,Search,Mobile,/search,search,False
+V0408_S00002,V0408,2026-02-06 14:38:06+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0408_S00003,V0408,2026-02-27 19:59:51+00:00,4,1,4,Referral,Referral,Desktop,/products,category,False
+V0409_S00001,V0409,2026-02-04 05:05:12+00:00,2,1,2,Other,Other,Mobile,/products,category,False
+V0409_S00002,V0409,2026-02-04 07:38:24+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0409_S00003,V0409,2026-02-04 08:35:48+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0409_S00004,V0409,2026-02-04 09:38:48+00:00,3,1,3,Organic Search,Search,Desktop,/blog,content,False
+V0410_S00001,V0410,2026-01-12 00:14:19+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0410_S00002,V0410,2026-01-30 02:51:13+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0410_S00003,V0410,2026-02-24 03:25:03+00:00,5,1,5,Paid Search,Search,Desktop,/,home,True
+V0411_S00001,V0411,2026-02-12 03:16:43+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0411_S00002,V0411,2026-02-12 05:15:02+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0411_S00003,V0411,2026-02-12 07:12:06+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0411_S00004,V0411,2026-02-12 10:11:02+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0411_S00005,V0411,2026-02-12 11:09:57+00:00,4,1,4,Organic Search,Search,Desktop,/search,search,False
+V0411_S00006,V0411,2026-02-12 12:56:37+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0411_S00007,V0411,2026-02-12 14:19:08+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0411_S00008,V0411,2026-02-12 17:21:36+00:00,1,1,1,Organic Search,Search,Mobile,/blog,content,False
+V0412_S00001,V0412,2026-01-09 21:25:00+00:00,4,1,4,Organic Search,Search,Mobile,/search,search,False
+V0412_S00002,V0412,2026-01-20 00:18:44+00:00,2,1,2,Direct,Direct,Tablet,/blog,content,False
+V0412_S00003,V0412,2026-02-18 05:35:42+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0412_S00004,V0412,2026-02-18 06:30:24+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0413_S00001,V0413,2026-03-01 08:42:00+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0414_S00001,V0414,2026-01-08 07:58:49+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0414_S00002,V0414,2026-02-03 02:59:37+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0414_S00003,V0414,2026-02-03 05:18:55+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0415_S00001,V0415,2026-03-01 17:04:14+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0415_S00002,V0415,2026-03-01 19:46:08+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0415_S00003,V0415,2026-03-01 20:58:56+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0415_S00004,V0415,2026-03-01 22:21:27+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0415_S00005,V0415,2026-03-01 23:28:24+00:00,4,1,4,Paid Search,Search,Desktop,/search,search,False
+V0416_S00001,V0416,2026-01-01 21:03:07+00:00,3,1,3,Direct,Direct,Tablet,/,home,False
+V0418_S00001,V0418,2026-01-19 14:38:10+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0418_S00002,V0418,2026-01-25 23:47:55+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0418_S00003,V0418,2026-02-27 02:51:48+00:00,5,1,5,Direct,Direct,Tablet,/products,category,True
+V0419_S00001,V0419,2026-01-17 20:09:24+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0419_S00002,V0419,2026-01-24 16:58:24+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0419_S00003,V0419,2026-01-29 21:23:21+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0419_S00004,V0419,2026-01-29 23:31:32+00:00,4,1,4,Paid Search,Search,Mobile,/,home,False
+V0419_S00005,V0419,2026-02-24 18:39:54+00:00,2,1,2,Paid Search,Search,Tablet,/products,category,False
+V0420_S00001,V0420,2026-02-06 15:39:46+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0420_S00002,V0420,2026-02-06 17:03:03+00:00,1,1,1,Direct,Direct,Tablet,/products,category,False
+V0421_S00001,V0421,2026-01-26 05:21:57+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0421_S00002,V0421,2026-01-26 06:15:02+00:00,5,1,5,Paid Search,Search,Desktop,/blog,content,True
+V0421_S00003,V0421,2026-01-26 07:46:44+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0422_S00001,V0422,2026-01-08 11:59:49+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0422_S00002,V0422,2026-01-16 05:58:22+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0422_S00003,V0422,2026-01-16 07:10:14+00:00,4,1,4,Social,Social,Tablet,/products,category,False
+V0422_S00004,V0422,2026-02-10 04:55:57+00:00,2,1,2,Paid Search,Search,Desktop,/search,search,False
+V0423_S00001,V0423,2026-02-08 23:55:26+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0423_S00002,V0423,2026-02-27 22:02:34+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0423_S00003,V0423,2026-02-28 00:07:55+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0423_S00004,V0423,2026-02-28 03:07:34+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0423_S00005,V0423,2026-02-28 05:00:33+00:00,1,1,1,Social,Social,Desktop,/products,category,False
+V0423_S00006,V0423,2026-02-28 07:46:49+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0424_S00001,V0424,2026-01-20 09:25:11+00:00,3,1,3,Referral,Referral,Tablet,/,home,False
+V0424_S00002,V0424,2026-01-20 10:19:28+00:00,5,1,5,Organic Search,Search,Tablet,/products,category,True
+V0424_S00003,V0424,2026-01-20 12:10:12+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0424_S00004,V0424,2026-02-23 21:22:27+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0425_S00001,V0425,2026-02-21 11:18:50+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0425_S00002,V0425,2026-02-21 12:52:36+00:00,4,1,4,Social,Social,Mobile,/products,category,False
+V0426_S00001,V0426,2026-02-15 15:10:19+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0426_S00002,V0426,2026-02-17 03:36:51+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0427_S00001,V0427,2026-01-27 05:06:21+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0427_S00002,V0427,2026-02-28 02:37:36+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0427_S00003,V0427,2026-02-28 05:33:56+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0427_S00004,V0427,2026-02-28 07:30:06+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0428_S00001,V0428,2026-01-30 02:36:40+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0428_S00002,V0428,2026-01-31 19:35:40+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0428_S00003,V0428,2026-01-31 22:06:53+00:00,3,1,3,Social,Social,Desktop,/products,category,False
+V0429_S00001,V0429,2026-01-01 19:04:23+00:00,5,1,5,Organic Search,Search,Desktop,/products,category,True
+V0429_S00002,V0429,2026-01-12 13:57:39+00:00,3,1,3,Paid Search,Search,Mobile,/search,search,False
+V0429_S00003,V0429,2026-02-05 17:00:19+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0430_S00001,V0430,2026-01-13 23:07:50+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0430_S00002,V0430,2026-01-26 23:16:41+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0430_S00003,V0430,2026-02-12 08:36:36+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0430_S00004,V0430,2026-02-12 10:45:30+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0430_S00005,V0430,2026-02-12 11:55:43+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0430_S00006,V0430,2026-02-12 14:50:34+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0430_S00007,V0430,2026-02-12 16:44:47+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0430_S00008,V0430,2026-02-12 19:13:03+00:00,4,1,4,Paid Search,Search,Desktop,/products,category,False
+V0430_S00009,V0430,2026-02-12 21:26:02+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0431_S00001,V0431,2026-02-20 11:18:18+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0431_S00002,V0431,2026-02-20 12:10:36+00:00,4,1,4,Organic Search,Search,Desktop,/blog,content,False
+V0431_S00003,V0431,2026-02-20 15:08:44+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0432_S00001,V0432,2026-01-31 21:12:24+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0432_S00002,V0432,2026-02-17 11:20:11+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0432_S00003,V0432,2026-02-17 13:46:41+00:00,4,1,4,Referral,Referral,Desktop,/search,search,False
+V0432_S00004,V0432,2026-02-17 16:36:12+00:00,3,1,3,Social,Social,Tablet,/,home,False
+V0432_S00005,V0432,2026-02-23 23:07:09+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0432_S00006,V0432,2026-02-26 16:37:32+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0433_S00001,V0433,2026-02-14 04:30:31+00:00,1,1,1,Direct,Direct,Desktop,/blog,content,False
+V0433_S00002,V0433,2026-02-14 06:45:25+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0433_S00003,V0433,2026-02-14 08:19:55+00:00,4,1,4,Paid Search,Search,Tablet,/products,category,False
+V0433_S00004,V0433,2026-02-14 10:29:21+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0434_S00001,V0434,2026-01-06 23:19:22+00:00,4,1,4,Organic Search,Search,Tablet,/,home,False
+V0434_S00002,V0434,2026-01-29 21:46:38+00:00,1,1,1,Paid Search,Search,Tablet,/products,category,False
+V0434_S00003,V0434,2026-02-07 10:25:26+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0434_S00004,V0434,2026-02-07 12:07:59+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0434_S00005,V0434,2026-02-07 14:11:27+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0434_S00006,V0434,2026-02-09 06:28:11+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0434_S00007,V0434,2026-02-09 09:02:53+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0435_S00001,V0435,2026-01-14 14:18:38+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0435_S00002,V0435,2026-02-08 00:17:32+00:00,2,1,2,Organic Search,Search,Tablet,/blog,content,False
+V0435_S00003,V0435,2026-02-08 02:02:56+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0435_S00004,V0435,2026-02-08 03:54:22+00:00,5,1,5,Paid Search,Search,Tablet,/,home,True
+V0436_S00001,V0436,2026-01-09 08:42:10+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0436_S00002,V0436,2026-02-02 00:49:05+00:00,2,1,2,Social,Social,Desktop,/search,search,False
+V0436_S00003,V0436,2026-02-02 03:11:16+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0436_S00004,V0436,2026-02-02 06:14:05+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0437_S00001,V0437,2026-01-07 22:56:35+00:00,2,1,2,Organic Search,Search,Desktop,/blog,content,False
+V0438_S00001,V0438,2026-01-17 23:36:27+00:00,3,1,3,Referral,Referral,Tablet,/,home,False
+V0438_S00002,V0438,2026-01-18 01:25:19+00:00,3,1,3,Paid Search,Search,Tablet,/blog,content,False
+V0438_S00003,V0438,2026-01-18 03:44:46+00:00,5,1,5,Social,Social,Mobile,/,home,True
+V0439_S00001,V0439,2026-01-11 21:03:37+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0439_S00002,V0439,2026-01-24 06:03:56+00:00,3,1,3,Social,Social,Mobile,/blog,content,False
+V0439_S00003,V0439,2026-02-26 16:19:31+00:00,3,1,3,Social,Social,Desktop,/,home,False
+V0439_S00004,V0439,2026-02-26 17:15:58+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0440_S00001,V0440,2026-01-13 16:12:36+00:00,3,1,3,Direct,Direct,Tablet,/products,category,False
+V0440_S00002,V0440,2026-01-13 19:22:09+00:00,4,1,4,Direct,Direct,Mobile,/search,search,False
+V0440_S00003,V0440,2026-01-17 10:25:24+00:00,4,1,4,Social,Social,Mobile,/,home,False
+V0441_S00001,V0441,2026-02-28 04:57:35+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0441_S00002,V0441,2026-02-28 05:59:59+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0441_S00003,V0441,2026-02-28 06:58:53+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0442_S00001,V0442,2026-02-27 09:24:19+00:00,1,1,1,Social,Social,Tablet,/search,search,False
+V0442_S00002,V0442,2026-02-27 10:46:42+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0442_S00003,V0442,2026-02-27 13:03:22+00:00,4,1,4,Referral,Referral,Tablet,/blog,content,False
+V0443_S00001,V0443,2026-01-12 23:12:23+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0443_S00002,V0443,2026-01-14 04:36:35+00:00,3,1,3,Organic Search,Search,Mobile,/search,search,False
+V0444_S00001,V0444,2026-02-20 15:34:00+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0444_S00002,V0444,2026-02-20 17:49:35+00:00,5,1,5,Referral,Referral,Tablet,/products,category,True
+V0444_S00003,V0444,2026-02-20 18:49:50+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0445_S00001,V0445,2026-02-10 14:34:50+00:00,5,1,5,Direct,Direct,Tablet,/products,category,True
+V0445_S00002,V0445,2026-02-26 02:14:26+00:00,2,1,2,Organic Search,Search,Desktop,/search,search,False
+V0445_S00003,V0445,2026-02-26 04:15:05+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0445_S00004,V0445,2026-02-26 06:27:43+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0445_S00005,V0445,2026-02-26 07:36:43+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0445_S00006,V0445,2026-02-26 08:37:01+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0445_S00007,V0445,2026-02-26 10:58:48+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0445_S00008,V0445,2026-02-26 13:52:53+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0446_S00001,V0446,2026-01-19 23:05:47+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0446_S00002,V0446,2026-01-20 01:12:48+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0446_S00003,V0446,2026-02-18 12:37:31+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0446_S00004,V0446,2026-02-18 14:14:05+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0447_S00001,V0447,2026-01-26 02:25:08+00:00,5,1,5,Organic Search,Search,Desktop,/,home,True
+V0447_S00002,V0447,2026-02-23 21:22:47+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0447_S00003,V0447,2026-02-23 22:59:22+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0447_S00004,V0447,2026-02-24 00:23:36+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0449_S00001,V0449,2026-02-25 03:52:40+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0449_S00002,V0449,2026-02-25 05:55:56+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0449_S00003,V0449,2026-02-25 08:19:33+00:00,2,1,2,Paid Search,Search,Tablet,/,home,False
+V0450_S00001,V0450,2026-01-16 19:53:09+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0450_S00002,V0450,2026-01-27 00:14:51+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0450_S00003,V0450,2026-01-27 01:12:37+00:00,1,1,1,Paid Search,Search,Tablet,/search,search,False
+V0450_S00004,V0450,2026-01-27 02:52:10+00:00,5,1,5,Referral,Referral,Desktop,/,home,True
+V0450_S00005,V0450,2026-02-22 14:09:47+00:00,4,1,4,Referral,Referral,Mobile,/search,search,False
+V0450_S00006,V0450,2026-02-22 17:11:15+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0451_S00001,V0451,2026-01-23 07:16:27+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0451_S00002,V0451,2026-01-23 08:24:17+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0451_S00003,V0451,2026-02-14 16:45:15+00:00,1,0,1,Organic Search,Search,Tablet,/product/104,product,False
+V0452_S00001,V0452,2026-02-15 04:39:35+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0452_S00002,V0452,2026-02-15 06:00:00+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0452_S00003,V0452,2026-02-15 08:37:40+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0453_S00001,V0453,2026-02-14 01:37:18+00:00,2,1,2,Referral,Referral,Tablet,/,home,False
+V0454_S00001,V0454,2026-01-16 01:10:06+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0454_S00002,V0454,2026-01-19 05:36:22+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0454_S00003,V0454,2026-02-18 08:59:15+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0455_S00001,V0455,2026-02-02 00:53:19+00:00,2,1,2,Referral,Referral,Desktop,/blog,content,False
+V0455_S00002,V0455,2026-03-01 09:27:46+00:00,1,1,1,Paid Search,Search,Mobile,/products,category,False
+V0455_S00003,V0455,2026-03-01 11:59:19+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0456_S00001,V0456,2026-02-01 16:06:45+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0456_S00002,V0456,2026-02-16 14:01:08+00:00,1,1,1,Paid Search,Search,Tablet,/products,category,False
+V0456_S00003,V0456,2026-02-16 16:43:20+00:00,2,1,2,Direct,Direct,Tablet,/,home,False
+V0457_S00001,V0457,2026-01-24 13:23:08+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0457_S00002,V0457,2026-01-24 15:11:25+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0457_S00003,V0457,2026-01-24 18:03:22+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0457_S00004,V0457,2026-01-24 20:12:38+00:00,3,1,3,Referral,Referral,Tablet,/products,category,False
+V0457_S00005,V0457,2026-01-24 22:03:38+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0457_S00006,V0457,2026-02-17 07:20:11+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0457_S00007,V0457,2026-02-17 09:45:24+00:00,5,1,5,Paid Search,Search,Mobile,/search,search,True
+V0457_S00008,V0457,2026-02-28 14:29:11+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0457_S00009,V0457,2026-02-28 17:10:42+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0458_S00001,V0458,2026-02-18 09:07:05+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0458_S00002,V0458,2026-02-18 10:04:24+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0458_S00003,V0458,2026-02-26 02:41:31+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0458_S00004,V0458,2026-02-26 04:40:30+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0459_S00001,V0459,2026-01-07 05:05:03+00:00,5,1,5,Direct,Direct,Tablet,/,home,True
+V0460_S00001,V0460,2026-01-25 23:10:35+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0460_S00002,V0460,2026-01-25 23:59:20+00:00,3,1,3,Paid Search,Search,Desktop,/products,category,False
+V0460_S00003,V0460,2026-02-20 14:19:34+00:00,4,1,4,Organic Search,Search,Tablet,/products,category,False
+V0460_S00004,V0460,2026-02-20 15:54:02+00:00,3,1,3,Organic Search,Search,Desktop,/search,search,False
+V0461_S00001,V0461,2026-02-24 12:41:39+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0461_S00002,V0461,2026-02-24 13:51:26+00:00,2,1,2,Organic Search,Search,Tablet,/search,search,False
+V0461_S00003,V0461,2026-02-24 16:24:08+00:00,3,0,3,Direct,Direct,Tablet,/product/105,product,False
+V0461_S00004,V0461,2026-02-25 20:10:57+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0461_S00005,V0461,2026-02-25 20:57:48+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0461_S00006,V0461,2026-02-25 22:31:12+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0461_S00007,V0461,2026-02-26 01:01:48+00:00,5,1,5,Paid Search,Search,Mobile,/search,search,True
+V0462_S00001,V0462,2026-01-30 22:30:26+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0463_S00001,V0463,2026-02-09 23:27:48+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0463_S00002,V0463,2026-02-10 00:33:31+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0463_S00003,V0463,2026-02-10 02:10:17+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0463_S00004,V0463,2026-02-27 02:48:29+00:00,2,1,2,Paid Search,Search,Tablet,/,home,False
+V0463_S00005,V0463,2026-02-27 03:59:47+00:00,3,1,3,Organic Search,Search,Tablet,/,home,False
+V0464_S00001,V0464,2026-01-18 23:56:21+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0464_S00002,V0464,2026-01-21 19:25:23+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0464_S00003,V0464,2026-01-21 20:46:45+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0464_S00004,V0464,2026-01-21 23:23:29+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0464_S00005,V0464,2026-01-30 04:13:45+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0465_S00001,V0465,2026-01-25 15:50:11+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0465_S00002,V0465,2026-01-25 17:11:07+00:00,4,1,4,Direct,Direct,Desktop,/products,category,False
+V0466_S00001,V0466,2026-02-11 18:32:33+00:00,2,1,2,Social,Social,Desktop,/blog,content,False
+V0466_S00002,V0466,2026-02-17 20:41:08+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0466_S00003,V0466,2026-02-17 23:15:50+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0466_S00004,V0466,2026-02-18 01:06:03+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0467_S00001,V0467,2026-01-20 23:23:42+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0467_S00002,V0467,2026-02-27 23:45:43+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0467_S00003,V0467,2026-02-28 01:15:40+00:00,5,1,5,Referral,Referral,Mobile,/products,category,True
+V0468_S00001,V0468,2026-01-01 14:37:15+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0468_S00002,V0468,2026-01-04 12:20:59+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0468_S00003,V0468,2026-02-10 21:42:27+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0468_S00004,V0468,2026-02-22 16:09:48+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0468_S00005,V0468,2026-02-22 17:09:00+00:00,1,1,1,Referral,Referral,Tablet,/blog,content,False
+V0468_S00006,V0468,2026-02-22 18:02:32+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0469_S00001,V0469,2026-02-22 06:32:57+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0469_S00002,V0469,2026-02-22 07:51:14+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0469_S00003,V0469,2026-02-22 09:15:37+00:00,4,1,4,Paid Search,Search,Desktop,/blog,content,False
+V0469_S00004,V0469,2026-02-23 03:49:46+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0469_S00005,V0469,2026-02-23 05:05:12+00:00,2,1,2,Paid Search,Search,Desktop,/products,category,False
+V0469_S00006,V0469,2026-02-23 07:29:49+00:00,4,1,4,Referral,Referral,Mobile,/search,search,False
+V0469_S00007,V0469,2026-02-23 10:07:09+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0469_S00008,V0469,2026-02-23 12:28:28+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0470_S00001,V0470,2026-01-05 19:52:54+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0470_S00002,V0470,2026-02-12 06:16:44+00:00,4,1,4,Direct,Direct,Tablet,/blog,content,False
+V0471_S00001,V0471,2026-02-06 08:18:13+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0472_S00001,V0472,2026-02-18 15:23:44+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0472_S00002,V0472,2026-02-18 17:28:02+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0472_S00003,V0472,2026-02-18 19:39:51+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0472_S00004,V0472,2026-02-18 20:36:37+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0472_S00005,V0472,2026-02-18 23:39:25+00:00,2,1,2,Referral,Referral,Mobile,/products,category,False
+V0472_S00006,V0472,2026-02-19 02:37:19+00:00,4,1,4,Direct,Direct,Mobile,/products,category,False
+V0473_S00001,V0473,2026-02-02 21:53:22+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0473_S00002,V0473,2026-02-03 00:52:34+00:00,4,1,4,Direct,Direct,Desktop,/,home,False
+V0473_S00003,V0473,2026-02-03 03:55:10+00:00,2,1,2,Direct,Direct,Mobile,/products,category,False
+V0474_S00001,V0474,2026-02-08 09:04:41+00:00,4,1,4,Social,Social,Mobile,/blog,content,False
+V0474_S00002,V0474,2026-02-08 10:39:44+00:00,4,1,4,Referral,Referral,Desktop,/blog,content,False
+V0474_S00003,V0474,2026-02-25 01:24:19+00:00,5,1,5,Social,Social,Desktop,/,home,True
+V0474_S00004,V0474,2026-02-25 03:41:16+00:00,5,1,5,Direct,Direct,Mobile,/blog,content,True
+V0474_S00005,V0474,2026-02-25 06:10:03+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0475_S00001,V0475,2026-01-15 00:56:05+00:00,5,1,5,Organic Search,Search,Mobile,/,home,True
+V0475_S00002,V0475,2026-02-16 13:23:35+00:00,3,1,3,Direct,Direct,Mobile,/blog,content,False
+V0475_S00003,V0475,2026-02-26 03:44:37+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0476_S00001,V0476,2026-01-24 20:11:06+00:00,4,1,4,Organic Search,Search,Tablet,/search,search,False
+V0476_S00002,V0476,2026-02-02 17:27:42+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0476_S00003,V0476,2026-02-05 13:55:26+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0476_S00004,V0476,2026-02-05 15:11:36+00:00,4,1,4,Social,Social,Tablet,/search,search,False
+V0476_S00005,V0476,2026-02-26 00:40:32+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0476_S00006,V0476,2026-02-26 03:06:25+00:00,4,1,4,Paid Search,Search,Mobile,/products,category,False
+V0477_S00001,V0477,2026-02-03 17:12:40+00:00,3,1,3,Referral,Referral,Mobile,/blog,content,False
+V0477_S00002,V0477,2026-02-08 10:16:23+00:00,4,1,4,Organic Search,Search,Mobile,/blog,content,False
+V0478_S00001,V0478,2026-02-07 18:32:54+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0479_S00001,V0479,2026-02-26 01:36:48+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0479_S00002,V0479,2026-02-26 03:57:19+00:00,5,1,5,Social,Social,Tablet,/blog,content,True
+V0479_S00003,V0479,2026-02-26 05:57:51+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0479_S00004,V0479,2026-02-26 07:56:37+00:00,2,1,2,Direct,Direct,Tablet,/blog,content,False
+V0480_S00001,V0480,2026-02-18 17:59:40+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0481_S00001,V0481,2026-02-15 22:11:02+00:00,2,1,2,Organic Search,Search,Mobile,/,home,False
+V0481_S00002,V0481,2026-02-16 00:57:04+00:00,4,1,4,Social,Social,Desktop,/blog,content,False
+V0481_S00003,V0481,2026-02-16 02:02:42+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0481_S00004,V0481,2026-02-16 04:14:17+00:00,3,1,3,Paid Search,Search,Tablet,/blog,content,False
+V0483_S00001,V0483,2026-03-01 20:29:14+00:00,1,1,1,Direct,Direct,Desktop,/search,search,False
+V0483_S00002,V0483,2026-03-01 21:50:46+00:00,4,1,4,Organic Search,Search,Mobile,/blog,content,False
+V0483_S00003,V0483,2026-03-02 00:11:57+00:00,5,1,5,Social,Social,Tablet,/blog,content,True
+V0484_S00001,V0484,2026-02-26 06:38:43+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0484_S00002,V0484,2026-02-26 08:52:50+00:00,4,1,4,Direct,Direct,Desktop,/blog,content,False
+V0484_S00003,V0484,2026-02-26 10:31:33+00:00,4,1,4,Direct,Direct,Desktop,/products,category,False
+V0485_S00001,V0485,2026-01-08 16:53:54+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0485_S00002,V0485,2026-01-08 19:13:09+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0485_S00003,V0485,2026-02-15 11:26:25+00:00,4,1,4,Organic Search,Search,Mobile,/products,category,False
+V0486_S00001,V0486,2026-01-06 14:26:46+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0486_S00002,V0486,2026-01-13 10:38:28+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0486_S00003,V0486,2026-01-13 19:44:10+00:00,4,1,4,Direct,Direct,Mobile,/,home,False
+V0486_S00004,V0486,2026-01-13 20:52:32+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0487_S00001,V0487,2026-02-13 08:24:10+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0488_S00001,V0488,2026-01-20 02:43:58+00:00,5,1,5,Direct,Direct,Tablet,/products,category,True
+V0488_S00002,V0488,2026-01-20 04:18:49+00:00,4,1,4,Referral,Referral,Tablet,/,home,False
+V0488_S00003,V0488,2026-01-28 13:12:18+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0488_S00004,V0488,2026-01-28 14:38:56+00:00,4,1,4,Paid Search,Search,Desktop,/,home,False
+V0488_S00005,V0488,2026-02-08 16:33:37+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0488_S00006,V0488,2026-02-28 22:43:16+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0489_S00001,V0489,2026-01-30 23:38:42+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0489_S00002,V0489,2026-01-31 00:54:35+00:00,3,1,3,Referral,Referral,Tablet,/search,search,False
+V0490_S00001,V0490,2026-01-20 05:06:26+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0490_S00002,V0490,2026-01-20 07:25:29+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0490_S00003,V0490,2026-02-09 20:49:58+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0490_S00004,V0490,2026-02-24 16:10:52+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0491_S00001,V0491,2026-01-30 05:49:32+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0491_S00002,V0491,2026-01-30 06:49:03+00:00,1,1,1,Paid Search,Search,Tablet,/blog,content,False
+V0491_S00003,V0491,2026-01-30 09:40:29+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0492_S00001,V0492,2026-02-27 13:17:56+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0492_S00002,V0492,2026-02-27 14:10:07+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0493_S00001,V0493,2026-02-12 20:58:53+00:00,2,1,2,Direct,Direct,Mobile,/blog,content,False
+V0493_S00002,V0493,2026-02-21 03:22:35+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0494_S00001,V0494,2026-01-07 03:39:10+00:00,1,1,1,Social,Social,Mobile,/,home,False
+V0495_S00001,V0495,2026-01-12 12:39:46+00:00,5,1,5,Referral,Referral,Mobile,/products,category,True
+V0495_S00002,V0495,2026-02-20 02:16:32+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0495_S00003,V0495,2026-02-20 03:39:30+00:00,4,1,4,Paid Search,Search,Mobile,/,home,False
+V0495_S00004,V0495,2026-02-20 04:56:02+00:00,4,1,4,Organic Search,Search,Tablet,/search,search,False
+V0496_S00001,V0496,2026-02-16 23:32:32+00:00,4,1,4,Paid Search,Search,Mobile,/blog,content,False
+V0496_S00002,V0496,2026-02-17 02:16:19+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0497_S00001,V0497,2026-01-12 18:02:11+00:00,3,1,3,Paid Search,Search,Desktop,/search,search,False
+V0497_S00002,V0497,2026-02-02 09:31:39+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0497_S00003,V0497,2026-02-02 10:28:27+00:00,1,1,1,Social,Social,Tablet,/,home,False
+V0498_S00001,V0498,2026-02-02 17:59:19+00:00,3,1,3,Social,Social,Tablet,/search,search,False
+V0498_S00002,V0498,2026-02-02 19:43:39+00:00,3,1,3,Referral,Referral,Desktop,/products,category,False
+V0498_S00003,V0498,2026-02-13 15:00:25+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0498_S00004,V0498,2026-02-23 20:11:30+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0499_S00001,V0499,2026-01-17 12:28:54+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0499_S00002,V0499,2026-02-18 09:57:06+00:00,5,1,5,Direct,Direct,Desktop,/search,search,True
+V0499_S00003,V0499,2026-02-18 13:01:52+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0499_S00004,V0499,2026-02-18 15:46:34+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0499_S00005,V0499,2026-02-18 17:01:21+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0499_S00006,V0499,2026-02-21 15:23:48+00:00,2,1,2,Organic Search,Search,Tablet,/products,category,False
+V0500_S00001,V0500,2026-02-22 23:34:32+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0501_S00001,V0501,2026-02-08 15:14:11+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0501_S00002,V0501,2026-02-08 16:21:38+00:00,4,1,4,Direct,Direct,Tablet,/products,category,False
+V0501_S00003,V0501,2026-02-16 22:00:10+00:00,4,1,4,Social,Social,Desktop,/blog,content,False
+V0502_S00001,V0502,2026-02-03 21:17:23+00:00,2,1,2,Referral,Referral,Mobile,/,home,False
+V0502_S00002,V0502,2026-02-04 00:06:00+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0502_S00003,V0502,2026-02-18 04:24:49+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0503_S00001,V0503,2026-02-06 08:16:56+00:00,2,1,2,Social,Social,Mobile,/products,category,False
+V0503_S00002,V0503,2026-02-20 19:34:14+00:00,5,1,5,Paid Search,Search,Tablet,/products,category,True
+V0503_S00003,V0503,2026-02-20 21:05:03+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0504_S00001,V0504,2026-01-28 04:37:26+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0504_S00002,V0504,2026-01-28 17:55:40+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0505_S00001,V0505,2026-02-21 06:08:11+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0505_S00002,V0505,2026-02-21 08:03:53+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0505_S00003,V0505,2026-02-21 10:38:44+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0505_S00004,V0505,2026-02-21 13:15:27+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0506_S00001,V0506,2026-01-20 08:02:58+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0506_S00002,V0506,2026-02-24 21:52:40+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0506_S00003,V0506,2026-02-25 00:29:17+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0506_S00004,V0506,2026-02-25 02:37:57+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0506_S00005,V0506,2026-02-25 04:10:22+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0506_S00006,V0506,2026-02-25 05:08:53+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0507_S00001,V0507,2026-01-30 18:48:54+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0507_S00002,V0507,2026-01-30 21:35:02+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0507_S00003,V0507,2026-01-31 00:17:54+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0508_S00001,V0508,2026-01-15 00:09:08+00:00,2,1,2,Organic Search,Search,Tablet,/blog,content,False
+V0508_S00002,V0508,2026-01-15 01:30:28+00:00,5,1,5,Direct,Direct,Tablet,/blog,content,True
+V0509_S00001,V0509,2026-01-11 07:29:44+00:00,4,1,4,Paid Search,Search,Mobile,/blog,content,False
+V0509_S00002,V0509,2026-02-01 16:56:02+00:00,5,1,5,Organic Search,Search,Desktop,/search,search,True
+V0510_S00001,V0510,2026-01-12 05:28:30+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0510_S00002,V0510,2026-01-13 21:56:42+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0510_S00003,V0510,2026-02-28 19:05:42+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0511_S00001,V0511,2026-02-03 15:52:11+00:00,2,1,2,Paid Search,Search,Tablet,/search,search,False
+V0511_S00002,V0511,2026-02-03 17:58:51+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0511_S00003,V0511,2026-02-26 08:30:13+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0512_S00001,V0512,2026-02-05 22:22:10+00:00,5,1,5,Paid Search,Search,Mobile,/search,search,True
+V0512_S00002,V0512,2026-02-11 15:34:30+00:00,2,1,2,Paid Search,Search,Mobile,/,home,False
+V0512_S00003,V0512,2026-02-11 17:46:00+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0513_S00001,V0513,2026-02-16 12:48:10+00:00,5,1,5,Social,Social,Mobile,/blog,content,True
+V0513_S00002,V0513,2026-02-16 15:22:45+00:00,1,0,1,Paid Search,Search,Desktop,/product/102,product,False
+V0513_S00003,V0513,2026-02-16 16:42:18+00:00,3,1,3,Organic Search,Search,Tablet,/blog,content,False
+V0513_S00004,V0513,2026-02-16 19:10:37+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0514_S00001,V0514,2026-02-02 18:39:14+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0514_S00002,V0514,2026-02-02 20:42:25+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0515_S00001,V0515,2026-01-08 15:22:54+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0516_S00001,V0516,2026-01-19 08:00:27+00:00,3,1,3,Referral,Referral,Mobile,/products,category,False
+V0516_S00002,V0516,2026-02-19 06:28:09+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0516_S00003,V0516,2026-02-19 08:38:26+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0516_S00004,V0516,2026-02-19 10:43:12+00:00,5,1,5,Paid Search,Search,Desktop,/blog,content,True
+V0516_S00005,V0516,2026-02-19 11:40:18+00:00,3,1,3,Paid Search,Search,Desktop,/blog,content,False
+V0517_S00001,V0517,2026-02-26 13:08:20+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0517_S00002,V0517,2026-02-26 15:28:34+00:00,1,1,1,Referral,Referral,Desktop,/search,search,False
+V0517_S00003,V0517,2026-02-26 18:20:32+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0519_S00001,V0519,2026-01-03 15:46:54+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False
+V0519_S00002,V0519,2026-01-25 19:23:53+00:00,3,1,3,Direct,Direct,Mobile,/,home,False
+V0519_S00003,V0519,2026-01-25 21:46:11+00:00,4,1,4,Other,Other,Mobile,/products,category,False
+V0519_S00004,V0519,2026-02-06 20:25:32+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0520_S00001,V0520,2026-02-13 11:56:10+00:00,4,1,4,Referral,Referral,Mobile,/products,category,False
+V0520_S00002,V0520,2026-02-13 14:47:45+00:00,3,1,3,Paid Search,Search,Tablet,/search,search,False
+V0521_S00001,V0521,2026-02-07 16:43:50+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0521_S00002,V0521,2026-02-28 19:51:18+00:00,5,1,5,Referral,Referral,Mobile,/,home,True
+V0521_S00003,V0521,2026-02-28 22:42:18+00:00,4,1,4,Organic Search,Search,Mobile,/search,search,False
+V0522_S00001,V0522,2026-01-25 19:13:31+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0522_S00002,V0522,2026-02-27 05:37:17+00:00,5,1,5,Organic Search,Search,Tablet,/blog,content,True
+V0522_S00003,V0522,2026-02-27 08:12:30+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0522_S00004,V0522,2026-02-27 10:20:52+00:00,4,1,4,Direct,Direct,Tablet,/search,search,False
+V0523_S00001,V0523,2026-01-14 23:29:00+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0523_S00002,V0523,2026-02-08 21:25:58+00:00,2,1,2,Social,Social,Tablet,/search,search,False
+V0524_S00001,V0524,2026-01-18 13:36:23+00:00,2,1,2,Organic Search,Search,Desktop,/,home,False
+V0525_S00001,V0525,2026-02-05 21:31:02+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0525_S00002,V0525,2026-02-06 00:31:10+00:00,3,1,3,Direct,Direct,Mobile,/search,search,False
+V0525_S00003,V0525,2026-02-06 01:21:59+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0526_S00001,V0526,2026-01-04 23:08:27+00:00,5,1,5,Paid Search,Search,Desktop,/products,category,True
+V0526_S00002,V0526,2026-02-07 20:52:21+00:00,2,1,2,Direct,Direct,Tablet,/blog,content,False
+V0526_S00003,V0526,2026-02-11 12:13:19+00:00,2,1,2,Referral,Referral,Desktop,/blog,content,False
+V0527_S00001,V0527,2026-02-27 23:11:37+00:00,5,1,5,Organic Search,Search,Mobile,/products,category,True
+V0527_S00002,V0527,2026-02-28 00:15:30+00:00,1,1,1,Paid Search,Search,Tablet,/,home,False
+V0527_S00003,V0527,2026-02-28 02:54:59+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0527_S00004,V0527,2026-02-28 05:06:14+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0527_S00005,V0527,2026-02-28 06:24:27+00:00,5,1,5,Social,Social,Mobile,/blog,content,True
+V0527_S00006,V0527,2026-02-28 07:44:59+00:00,3,1,3,Social,Social,Desktop,/,home,False
+V0528_S00001,V0528,2026-02-17 09:29:28+00:00,1,1,1,Paid Search,Search,Mobile,/search,search,False
+V0528_S00002,V0528,2026-02-17 12:22:38+00:00,4,1,4,Social,Social,Desktop,/blog,content,False
+V0529_S00001,V0529,2026-01-28 09:06:31+00:00,2,1,2,Direct,Direct,Desktop,/blog,content,False
+V0530_S00001,V0530,2026-01-06 17:53:56+00:00,3,1,3,Direct,Direct,Desktop,/,home,False
+V0530_S00002,V0530,2026-02-01 05:59:00+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0530_S00003,V0530,2026-02-28 17:52:05+00:00,3,1,3,Organic Search,Search,Desktop,/blog,content,False
+V0531_S00001,V0531,2026-01-11 03:26:01+00:00,5,1,5,Organic Search,Search,Tablet,/search,search,True
+V0532_S00001,V0532,2026-02-03 23:30:33+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0532_S00002,V0532,2026-02-04 01:20:42+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0532_S00003,V0532,2026-02-08 08:36:06+00:00,1,1,1,Organic Search,Search,Mobile,/,home,False
+V0533_S00001,V0533,2026-01-01 12:49:54+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0533_S00002,V0533,2026-02-04 13:55:56+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0533_S00003,V0533,2026-02-04 15:51:00+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0534_S00001,V0534,2026-01-07 15:24:15+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0534_S00002,V0534,2026-01-07 17:25:18+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0534_S00003,V0534,2026-01-07 19:18:02+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0535_S00001,V0535,2026-02-12 19:49:25+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0535_S00002,V0535,2026-02-20 00:15:54+00:00,2,1,2,Referral,Referral,Mobile,/blog,content,False
+V0535_S00003,V0535,2026-02-20 01:47:34+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0535_S00004,V0535,2026-02-20 03:19:56+00:00,3,1,3,Paid Search,Search,Mobile,/unknown,unknown,False
+V0536_S00001,V0536,2026-02-11 13:14:10+00:00,1,1,1,Direct,Direct,Tablet,/,home,False
+V0537_S00001,V0537,2026-01-03 02:32:22+00:00,1,1,1,Direct,Direct,Desktop,/products,category,False
+V0537_S00002,V0537,2026-01-05 08:58:47+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0537_S00003,V0537,2026-01-05 10:33:41+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0538_S00001,V0538,2026-01-22 02:16:51+00:00,2,1,2,Social,Social,Desktop,/products,category,False
+V0538_S00002,V0538,2026-01-22 04:03:36+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0538_S00003,V0538,2026-02-23 09:02:20+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0538_S00004,V0538,2026-02-23 10:30:37+00:00,1,1,1,Referral,Referral,Tablet,/search,search,False
+V0538_S00005,V0538,2026-02-23 11:18:50+00:00,4,1,4,Social,Social,Mobile,/blog,content,False
+V0538_S00006,V0538,2026-02-23 13:23:18+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0539_S00001,V0539,2026-02-25 12:28:27+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0539_S00002,V0539,2026-02-25 14:37:14+00:00,1,1,1,Direct,Direct,Mobile,/,home,False
+V0540_S00001,V0540,2026-01-27 17:56:46+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0540_S00002,V0540,2026-02-16 10:29:40+00:00,4,1,4,Referral,Referral,Mobile,/,home,False
+V0540_S00003,V0540,2026-02-16 11:45:03+00:00,4,1,4,Social,Social,Desktop,/,home,False
+V0540_S00004,V0540,2026-02-16 12:49:21+00:00,1,1,1,Direct,Direct,Tablet,/products,category,False
+V0540_S00005,V0540,2026-02-16 14:20:41+00:00,2,1,2,Organic Search,Search,Mobile,/products,category,False
+V0541_S00001,V0541,2026-02-02 11:41:10+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0542_S00001,V0542,2026-02-02 05:15:02+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0542_S00002,V0542,2026-02-02 08:04:23+00:00,3,1,3,Organic Search,Search,Mobile,/,home,False
+V0542_S00003,V0542,2026-02-02 10:40:28+00:00,4,1,4,Organic Search,Search,Tablet,/,home,False
+V0543_S00001,V0543,2026-01-23 19:56:19+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0543_S00002,V0543,2026-01-23 22:51:48+00:00,3,1,3,Organic Search,Search,Desktop,/products,category,False
+V0543_S00003,V0543,2026-01-31 11:43:00+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0543_S00004,V0543,2026-01-31 13:38:01+00:00,2,1,2,Organic Search,Search,Desktop,/blog,content,False
+V0544_S00001,V0544,2026-01-26 18:02:15+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0544_S00002,V0544,2026-02-27 20:12:59+00:00,3,1,3,Organic Search,Search,Tablet,/search,search,False
+V0544_S00003,V0544,2026-02-27 21:45:13+00:00,3,1,3,Direct,Direct,Desktop,/blog,content,False
+V0544_S00004,V0544,2026-02-27 22:58:58+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0545_S00001,V0545,2026-02-05 20:17:44+00:00,2,1,2,Social,Social,Tablet,/products,category,False
+V0546_S00001,V0546,2026-01-15 12:57:08+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0546_S00002,V0546,2026-02-15 12:47:11+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0547_S00001,V0547,2026-01-19 14:25:19+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0547_S00002,V0547,2026-01-30 21:35:56+00:00,4,1,4,Organic Search,Search,Mobile,/search,search,False
+V0548_S00001,V0548,2026-02-17 01:19:30+00:00,4,0,4,Social,Social,Desktop,/product/101,product,True
+V0548_S00002,V0548,2026-02-17 03:56:09+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0548_S00003,V0548,2026-02-17 06:56:56+00:00,3,0,3,Paid Search,Search,Mobile,/search,search,False
+V0549_S00001,V0549,2026-01-14 09:48:28+00:00,2,1,2,Direct,Direct,Mobile,/,home,False
+V0549_S00002,V0549,2026-01-24 11:22:05+00:00,3,1,3,Referral,Referral,Mobile,/products,category,False
+V0549_S00003,V0549,2026-01-24 13:46:50+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0550_S00001,V0550,2026-01-12 12:31:20+00:00,2,1,2,Organic Search,Search,Mobile,/blog,content,False
+V0551_S00001,V0551,2026-02-04 00:15:31+00:00,4,1,4,Direct,Direct,Desktop,/products,category,False
+V0551_S00002,V0551,2026-02-04 03:24:39+00:00,1,1,1,Referral,Referral,Mobile,/,home,False
+V0551_S00003,V0551,2026-02-04 04:28:18+00:00,5,1,5,Organic Search,Search,Mobile,/,home,True
+V0551_S00004,V0551,2026-02-04 07:09:42+00:00,2,1,2,Referral,Referral,Tablet,/products,category,False
+V0552_S00001,V0552,2026-01-21 01:18:05+00:00,5,1,5,Social,Social,Tablet,/,home,True
+V0553_S00001,V0553,2026-01-09 22:19:02+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0553_S00002,V0553,2026-02-22 00:04:08+00:00,3,1,3,Social,Social,Mobile,/search,search,False
+V0553_S00003,V0553,2026-02-24 04:03:30+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0553_S00004,V0553,2026-02-24 07:06:13+00:00,3,1,3,Paid Search,Search,Desktop,/products,category,False
+V0553_S00005,V0553,2026-02-24 09:13:21+00:00,5,1,5,Organic Search,Search,Desktop,/,home,True
+V0553_S00006,V0553,2026-02-24 12:18:27+00:00,2,1,2,Referral,Referral,Desktop,/search,search,False
+V0553_S00007,V0553,2026-02-24 13:54:20+00:00,1,1,1,Direct,Direct,Mobile,/search,search,False
+V0554_S00001,V0554,2026-01-28 16:49:19+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0555_S00001,V0555,2026-02-09 00:37:09+00:00,5,1,5,Direct,Direct,Tablet,/,home,True
+V0556_S00001,V0556,2026-02-22 01:27:52+00:00,1,1,1,Social,Social,Tablet,/products,category,False
+V0556_S00002,V0556,2026-02-22 02:44:55+00:00,4,1,4,Direct,Direct,Desktop,/products,category,False
+V0556_S00003,V0556,2026-02-22 04:28:34+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0557_S00001,V0557,2026-02-27 18:26:19+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0557_S00002,V0557,2026-02-27 21:12:46+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0557_S00003,V0557,2026-02-27 22:17:41+00:00,3,1,3,Referral,Referral,Tablet,/,home,False
+V0557_S00004,V0557,2026-02-28 00:54:59+00:00,1,1,1,Paid Search,Search,Mobile,/blog,content,False
+V0558_S00001,V0558,2026-01-21 14:43:51+00:00,2,1,2,Paid Search,Search,Tablet,/blog,content,False
+V0558_S00002,V0558,2026-01-30 00:58:40+00:00,2,1,2,Social,Social,Mobile,/,home,False
+V0558_S00003,V0558,2026-02-05 13:38:45+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0559_S00001,V0559,2026-01-14 22:37:37+00:00,3,1,3,Social,Social,Desktop,/search,search,False
+V0560_S00001,V0560,2026-02-17 20:35:52+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0560_S00002,V0560,2026-02-25 00:34:03+00:00,5,1,5,Direct,Direct,Mobile,/search,search,True
+V0560_S00003,V0560,2026-02-25 01:46:02+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0563_S00001,V0563,2026-01-05 09:56:29+00:00,1,1,1,Direct,Direct,Mobile,/blog,content,False
+V0563_S00002,V0563,2026-01-09 03:56:19+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0563_S00003,V0563,2026-01-24 12:01:20+00:00,3,1,3,Direct,Direct,Desktop,/products,category,False
+V0564_S00001,V0564,2026-01-31 02:06:19+00:00,2,1,2,Paid Search,Search,Mobile,/products,category,False
+V0564_S00002,V0564,2026-01-31 03:52:16+00:00,2,1,2,Referral,Referral,Desktop,/products,category,False
+V0564_S00003,V0564,2026-01-31 05:46:43+00:00,1,1,1,Organic Search,Search,Tablet,/products,category,False
+V0565_S00001,V0565,2026-01-14 15:06:46+00:00,3,1,3,Paid Search,Search,Mobile,/products,category,False
+V0565_S00002,V0565,2026-01-31 04:26:34+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0565_S00003,V0565,2026-01-31 06:29:01+00:00,1,1,1,Organic Search,Search,Tablet,/blog,content,False
+V0565_S00004,V0565,2026-02-26 11:35:21+00:00,2,1,2,Paid Search,Search,Desktop,/,home,False
+V0566_S00001,V0566,2026-01-14 20:12:11+00:00,2,1,2,Paid Search,Search,Desktop,/search,search,False
+V0566_S00002,V0566,2026-02-14 17:30:35+00:00,4,1,4,Social,Social,Desktop,/search,search,False
+V0568_S00001,V0568,2026-02-15 08:48:28+00:00,2,1,2,Referral,Referral,Mobile,/search,search,False
+V0568_S00002,V0568,2026-02-22 07:39:56+00:00,3,1,3,Referral,Referral,Desktop,/,home,False
+V0569_S00001,V0569,2026-02-24 02:46:46+00:00,2,1,2,Social,Social,Tablet,/,home,False
+V0570_S00001,V0570,2026-02-11 02:26:07+00:00,3,1,3,Referral,Referral,Mobile,/unknown,unknown,False
+V0570_S00002,V0570,2026-02-11 03:29:33+00:00,3,1,3,Direct,Direct,Mobile,/products,category,False
+V0571_S00001,V0571,2026-01-11 04:55:21+00:00,3,1,3,Paid Search,Search,Desktop,/,home,False
+V0571_S00002,V0571,2026-01-11 06:30:27+00:00,1,1,1,Referral,Referral,Mobile,/products,category,False
+V0572_S00001,V0572,2026-02-05 06:49:07+00:00,1,1,1,Referral,Referral,Tablet,/products,category,False
+V0572_S00002,V0572,2026-02-05 09:17:05+00:00,1,1,1,Direct,Direct,Mobile,/products,category,False
+V0572_S00003,V0572,2026-02-05 11:55:24+00:00,4,1,4,Direct,Direct,Mobile,/products,category,False
+V0572_S00004,V0572,2026-02-20 12:05:29+00:00,3,1,3,Paid Search,Search,Mobile,/blog,content,False
+V0573_S00001,V0573,2026-01-30 22:59:33+00:00,4,1,4,Direct,Direct,Mobile,/,home,False
+V0573_S00002,V0573,2026-02-28 19:54:48+00:00,5,1,5,Paid Search,Search,Desktop,/,home,True
+V0573_S00003,V0573,2026-02-28 21:42:02+00:00,1,1,1,Paid Search,Search,Desktop,/products,category,False
+V0573_S00004,V0573,2026-02-28 22:42:55+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0573_S00005,V0573,2026-02-28 23:52:56+00:00,2,0,2,Referral,Referral,Mobile,/product/104,product,False
+V0573_S00006,V0573,2026-03-01 02:09:03+00:00,1,1,1,Organic Search,Search,Desktop,/blog,content,False
+V0573_S00007,V0573,2026-03-01 04:12:43+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0574_S00001,V0574,2026-02-26 15:30:49+00:00,4,1,4,Social,Social,Tablet,/blog,content,False
+V0575_S00001,V0575,2026-02-11 20:17:15+00:00,2,1,2,Paid Search,Search,Mobile,/blog,content,False
+V0575_S00002,V0575,2026-02-11 23:16:30+00:00,5,1,5,Paid Search,Search,Tablet,/blog,content,True
+V0576_S00001,V0576,2026-01-27 14:15:50+00:00,1,1,1,Referral,Referral,Desktop,/,home,False
+V0576_S00002,V0576,2026-02-10 06:29:27+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0576_S00003,V0576,2026-02-10 08:29:07+00:00,1,1,1,Organic Search,Search,Tablet,/,home,False
+V0576_S00004,V0576,2026-02-10 11:14:49+00:00,5,1,5,Paid Search,Search,Tablet,/search,search,True
+V0577_S00001,V0577,2026-02-11 23:08:01+00:00,1,1,1,Social,Social,Mobile,/products,category,False
+V0577_S00002,V0577,2026-02-19 03:28:40+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0577_S00003,V0577,2026-02-19 04:21:46+00:00,1,1,1,Organic Search,Search,Desktop,/search,search,False
+V0579_S00001,V0579,2026-02-16 23:09:35+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0579_S00002,V0579,2026-02-17 00:53:32+00:00,5,1,5,Paid Search,Search,Desktop,/blog,content,True
+V0579_S00003,V0579,2026-02-27 04:40:23+00:00,2,1,2,Direct,Direct,Desktop,/,home,False
+V0579_S00004,V0579,2026-02-27 06:45:45+00:00,2,1,2,Organic Search,Search,Desktop,/blog,content,False
+V0579_S00005,V0579,2026-02-27 09:33:34+00:00,1,1,1,Paid Search,Search,Desktop,/,home,False
+V0580_S00001,V0580,2026-02-16 21:26:00+00:00,2,1,2,Referral,Referral,Desktop,/blog,content,False
+V0580_S00002,V0580,2026-02-16 22:50:32+00:00,1,1,1,Social,Social,Desktop,/search,search,False
+V0581_S00001,V0581,2026-02-09 07:54:07+00:00,2,1,2,Organic Search,Search,Desktop,/products,category,False
+V0581_S00002,V0581,2026-02-09 10:38:56+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0581_S00003,V0581,2026-02-22 18:18:57+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0582_S00001,V0582,2026-01-31 12:35:16+00:00,1,1,1,Referral,Referral,Mobile,/search,search,False
+V0582_S00002,V0582,2026-02-18 04:41:22+00:00,2,1,2,Social,Social,Mobile,/blog,content,False
+V0582_S00003,V0582,2026-02-18 05:43:35+00:00,3,1,3,Paid Search,Search,Tablet,/products,category,False
+V0582_S00004,V0582,2026-02-18 07:42:19+00:00,3,1,3,Referral,Referral,Desktop,/search,search,False
+V0583_S00001,V0583,2026-02-07 13:57:38+00:00,3,1,3,Organic Search,Search,Mobile,/products,category,False
+V0583_S00002,V0583,2026-02-14 20:48:45+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0584_S00001,V0584,2026-01-29 21:50:39+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0584_S00002,V0584,2026-03-01 16:34:43+00:00,5,1,5,Referral,Referral,Desktop,/search,search,True
+V0585_S00001,V0585,2026-01-19 06:07:38+00:00,2,1,2,Social,Social,Tablet,/blog,content,False
+V0585_S00002,V0585,2026-02-04 05:55:53+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0586_S00001,V0586,2026-02-05 16:47:54+00:00,2,1,2,Direct,Direct,Mobile,/search,search,False
+V0586_S00002,V0586,2026-02-05 19:19:08+00:00,2,1,2,Referral,Referral,Tablet,/search,search,False
+V0586_S00003,V0586,2026-02-05 21:20:56+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0586_S00004,V0586,2026-02-05 22:47:06+00:00,1,1,1,Paid Search,Search,Desktop,/blog,content,False
+V0587_S00001,V0587,2026-02-08 13:28:33+00:00,1,1,1,Referral,Referral,Desktop,/products,category,False
+V0587_S00002,V0587,2026-02-08 15:20:58+00:00,1,1,1,Referral,Referral,Mobile,/blog,content,False
+V0587_S00003,V0587,2026-02-08 17:05:43+00:00,4,1,4,Paid Search,Search,Tablet,/,home,False
+V0588_S00001,V0588,2026-02-27 00:11:53+00:00,2,1,2,Direct,Direct,Desktop,/search,search,False
+V0588_S00002,V0588,2026-02-27 22:05:11+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0588_S00003,V0588,2026-02-28 00:42:02+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0588_S00004,V0588,2026-02-28 02:15:40+00:00,3,1,3,Organic Search,Search,Mobile,/blog,content,False
+V0588_S00005,V0588,2026-02-28 05:01:17+00:00,4,1,4,Referral,Referral,Desktop,/search,search,False
+V0588_S00006,V0588,2026-02-28 06:29:39+00:00,1,1,1,Paid Search,Search,Mobile,/,home,False
+V0588_S00007,V0588,2026-02-28 07:53:01+00:00,4,1,4,Organic Search,Search,Tablet,/blog,content,False
+V0588_S00008,V0588,2026-02-28 10:29:30+00:00,1,1,1,Social,Social,Mobile,/blog,content,False
+V0589_S00001,V0589,2026-01-01 22:15:59+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0589_S00002,V0589,2026-02-12 03:47:48+00:00,3,1,3,Referral,Referral,Desktop,/blog,content,False
+V0589_S00003,V0589,2026-02-12 05:42:08+00:00,1,1,1,Referral,Referral,Tablet,/,home,False
+V0590_S00001,V0590,2026-01-06 03:47:26+00:00,4,1,4,Organic Search,Search,Tablet,/search,search,False
+V0590_S00002,V0590,2026-01-06 05:53:34+00:00,1,1,1,Social,Social,Desktop,/,home,False
+V0590_S00003,V0590,2026-01-07 04:00:15+00:00,2,1,2,Referral,Referral,Tablet,/blog,content,False
+V0590_S00004,V0590,2026-02-16 21:34:53+00:00,5,1,5,Paid Search,Search,Desktop,/products,category,True
+V0590_S00005,V0590,2026-02-16 22:39:30+00:00,3,0,3,Social,Social,Mobile,/,home,False
+V0590_S00006,V0590,2026-02-17 01:20:33+00:00,3,1,3,Paid Search,Search,Tablet,/,home,False
+V0591_S00001,V0591,2026-02-17 00:04:53+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0591_S00002,V0591,2026-02-20 13:22:07+00:00,1,1,1,Organic Search,Search,Mobile,/products,category,False
+V0591_S00003,V0591,2026-02-20 14:17:41+00:00,1,1,1,Organic Search,Search,Desktop,/products,category,False
+V0592_S00001,V0592,2026-02-10 09:10:28+00:00,1,1,1,Social,Social,Mobile,/search,search,False
+V0592_S00002,V0592,2026-02-11 23:27:31+00:00,2,1,2,Social,Social,Desktop,/,home,False
+V0592_S00003,V0592,2026-02-12 00:51:55+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0592_S00004,V0592,2026-02-12 03:31:07+00:00,5,1,5,Paid Search,Search,Mobile,/products,category,True
+V0592_S00005,V0592,2026-02-12 05:02:15+00:00,1,1,1,Direct,Direct,Desktop,/,home,False
+V0593_S00001,V0593,2026-02-12 05:30:25+00:00,2,1,2,Direct,Direct,Desktop,/products,category,False
+V0593_S00002,V0593,2026-02-12 08:27:21+00:00,1,1,1,Social,Social,Tablet,/blog,content,False
+V0593_S00003,V0593,2026-02-14 04:32:27+00:00,2,1,2,Paid Search,Search,Mobile,/search,search,False
+V0594_S00001,V0594,2026-01-21 01:26:35+00:00,1,1,1,Organic Search,Search,Desktop,/,home,False
+V0594_S00002,V0594,2026-02-14 19:01:44+00:00,2,1,2,Direct,Direct,Tablet,/products,category,False
+V0594_S00003,V0594,2026-02-14 21:39:03+00:00,3,1,3,Direct,Direct,Tablet,/search,search,False
+V0594_S00004,V0594,2026-02-15 00:44:58+00:00,1,1,1,Organic Search,Search,Tablet,/search,search,False
+V0595_S00001,V0595,2026-01-26 12:44:11+00:00,4,1,4,Paid Search,Search,Mobile,/search,search,False
+V0595_S00002,V0595,2026-01-26 14:37:55+00:00,3,1,3,Direct,Direct,Desktop,/search,search,False
+V0597_S00001,V0597,2026-01-16 07:57:24+00:00,2,1,2,Paid Search,Search,Desktop,/blog,content,False
+V0599_S00001,V0599,2026-02-17 13:19:15+00:00,1,1,1,Organic Search,Search,Mobile,/search,search,False
+V0599_S00002,V0599,2026-02-26 14:08:10+00:00,1,1,1,Direct,Direct,Tablet,/blog,content,False
+V0599_S00003,V0599,2026-02-26 15:06:49+00:00,3,1,3,Organic Search,Search,Tablet,/products,category,False
+V0599_S00004,V0599,2026-02-26 16:15:20+00:00,1,1,1,Direct,Direct,Tablet,/search,search,False
+V0600_S00001,V0600,2026-01-31 17:23:40+00:00,1,1,1,Referral,Referral,Desktop,/blog,content,False
+V0600_S00002,V0600,2026-02-18 19:50:55+00:00,2,1,2,Direct,Direct,Tablet,/search,search,False

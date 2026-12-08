@@ -1,0 +1,5 @@
+device_type,sessions,purchase_sessions,purchase_session_rate_percent
+Mobile,673,50,7.43
+Desktop,597,47,7.87
+Tablet,586,52,8.87
+Unknown,9,0,0.0

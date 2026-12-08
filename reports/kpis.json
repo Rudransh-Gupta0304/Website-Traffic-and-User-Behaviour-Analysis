@@ -1,0 +1,190 @@
+{
+    "project": "Website Traffic and User Behaviour Analysis",
+    "data_file": "data/clean/raw_events_clean.csv",
+    "session_timeout_minutes": 30,
+    "assumptions": [
+        "All valid timestamps are converted to UTC before sessionisation.",
+        "A new session begins after more than 30 minutes of inactivity.",
+        "Rows with invalid timestamps or missing visitor IDs are retained in event totals but excluded from session-based KPIs.",
+        "Bots are excluded from human-behaviour KPIs.",
+        "Bounce is a human session whose only event is one page_view; eligible denominator sessions contain at least one page_view.",
+        "Conversion means a human session contains at least one purchase event.",
+        "Traffic source replaces the requested regional breakdown because no geographic field is supplied.",
+        "Funnel counts are session-level event-presence counts and are not necessarily sequential."
+    ],
+    "overview": {
+        "total_events_in_cleaned_file": 4604,
+        "human_events": 4227,
+        "bot_events": 377,
+        "bot_event_percentage": 8.19,
+        "unique_human_visitors_with_valid_session_timestamps": 592,
+        "human_sessions": 1857,
+        "sessions_with_page_views_eligible_for_bounce_rate": 1831,
+        "bounced_sessions": 685,
+        "bounce_rate_percent": 37.41,
+        "converted_sessions": 149,
+        "conversion_rate_percent": 8.02,
+        "average_events_per_human_session": 2.27,
+        "invalid_timestamp_events_retained_but_not_sessionised": 10,
+        "events_with_missing_visitor_id_retained_but_not_sessionised": 0,
+        "events_without_session_id": 10
+    },
+    "conversion_funnel": [
+        {
+            "stage": "page_view",
+            "sessions": 1831,
+            "conversion_from_previous_stage_percent": NaN
+        },
+        {
+            "stage": "product_view",
+            "sessions": 1156,
+            "conversion_from_previous_stage_percent": 63.13
+        },
+        {
+            "stage": "add_to_cart",
+            "sessions": 690,
+            "conversion_from_previous_stage_percent": 59.69
+        },
+        {
+            "stage": "begin_checkout",
+            "sessions": 382,
+            "conversion_from_previous_stage_percent": 55.36
+        },
+        {
+            "stage": "purchase",
+            "sessions": 149,
+            "conversion_from_previous_stage_percent": 39.01
+        }
+    ],
+    "top_pages": [
+        {
+            "page_url": "/products",
+            "page_type": "category",
+            "page_views": 485
+        },
+        {
+            "page_url": "/search",
+            "page_type": "search",
+            "page_views": 470
+        },
+        {
+            "page_url": "/",
+            "page_type": "home",
+            "page_views": 463
+        },
+        {
+            "page_url": "/blog",
+            "page_type": "content",
+            "page_views": 409
+        },
+        {
+            "page_url": "/unknown",
+            "page_type": "unknown",
+            "page_views": 6
+        }
+    ],
+    "traffic_source_performance": [
+        {
+            "traffic_source": "Organic Search",
+            "source_group": "Search",
+            "sessions": 390,
+            "visitors": 280,
+            "converted_sessions": 39,
+            "conversion_rate_percent": 10.0
+        },
+        {
+            "traffic_source": "Paid Search",
+            "source_group": "Search",
+            "sessions": 382,
+            "visitors": 286,
+            "converted_sessions": 38,
+            "conversion_rate_percent": 9.95
+        },
+        {
+            "traffic_source": "Direct",
+            "source_group": "Direct",
+            "sessions": 371,
+            "visitors": 280,
+            "converted_sessions": 24,
+            "conversion_rate_percent": 6.47
+        },
+        {
+            "traffic_source": "Referral",
+            "source_group": "Referral",
+            "sessions": 355,
+            "visitors": 266,
+            "converted_sessions": 23,
+            "conversion_rate_percent": 6.48
+        },
+        {
+            "traffic_source": "Social",
+            "source_group": "Social",
+            "sessions": 351,
+            "visitors": 265,
+            "converted_sessions": 25,
+            "conversion_rate_percent": 7.12
+        },
+        {
+            "traffic_source": "Other",
+            "source_group": "Other",
+            "sessions": 8,
+            "visitors": 8,
+            "converted_sessions": 0,
+            "conversion_rate_percent": 0.0
+        }
+    ],
+    "page_category_performance": [
+        {
+            "page_type": "category",
+            "page_views": 485
+        },
+        {
+            "page_type": "search",
+            "page_views": 470
+        },
+        {
+            "page_type": "home",
+            "page_views": 463
+        },
+        {
+            "page_type": "content",
+            "page_views": 409
+        },
+        {
+            "page_type": "unknown",
+            "page_views": 6
+        }
+    ],
+    "bounce_rate_by_landing_page_type": [
+        {
+            "landing_page_type": "home",
+            "sessions": 462,
+            "bounced_sessions": 189,
+            "bounce_rate_percent": 40.91
+        },
+        {
+            "landing_page_type": "content",
+            "sessions": 408,
+            "bounced_sessions": 162,
+            "bounce_rate_percent": 39.71
+        },
+        {
+            "landing_page_type": "category",
+            "sessions": 485,
+            "bounced_sessions": 171,
+            "bounce_rate_percent": 35.26
+        },
+        {
+            "landing_page_type": "search",
+            "sessions": 470,
+            "bounced_sessions": 161,
+            "bounce_rate_percent": 34.26
+        },
+        {
+            "landing_page_type": "unknown",
+            "sessions": 6,
+            "bounced_sessions": 2,
+            "bounce_rate_percent": 33.33
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+source_id,source_name,source_group
+S01,Direct,Direct
+S02,Organic Search,Search
+S03,Paid Search,Search
+S04,Social,Social
+S05,Referral,Referral
+S06,Other,Other

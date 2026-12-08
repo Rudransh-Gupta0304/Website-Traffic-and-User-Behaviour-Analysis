@@ -1,0 +1,47 @@
+event_id,visitor_id,event_timestamp,page_url,event_type,traffic_source,device_type,user_agent
+E0002207,V0472,2026-02-19T01:28:02+08:00,/products,page_view,Organic Search,Tablet,Firefox/Linux
+E0002469,V0415,2026-03-02T06:21:27+08:00,/blog,page_view,Paid Search,Tablet,Safari/Mac
+E0003767,V0309,2026-02-16T15:35:41-05:00,/products,page_view,Direct,Mobile,Safari/Mac
+E0004087,V0187,2026-02-08T14:41:35+05:30,/products,page_view,Organic Search,Mobile,Safari/Mac
+E0001478,V0092,2026-01-26T18:51:26-05:00,/blog,page_view,Referral,Mobile,Chrome/Android
+E0002647,V0465,2026-01-25T17:12:32+00:00,/product/104,product_view,Direct,Desktop,Chrome/Windows
+E0000075,BOT0007,2026-01-23T20:11:16+01:00,/checkout,begin_checkout,Referral,Tablet,Googlebot
+E0004355,V0350,2026-01-26T23:44:37+08:00,/products,page_view,Social,Desktop,Safari/iPhone
+E0002311,V0300,2026-02-21T21:40:16+08:00,/cart,add_to_cart,Direct,Mobile,Chrome/Android
+E0001509,V0198,2026-01-06T19:32:31-08:00,/products,page_view,Referral,Tablet,Chrome/Windows
+E0001970,V0139,2026-01-27T13:58:44-05:00,/product/104,product_view,Paid Search,Mobile,Chrome/Windows
+E0001154,V0047,2026-02-07T05:56:39+00:00,/products,page_view,Direct,Desktop,Safari/Mac
+E0002053,V0295,2026-02-24T19:17:47+01:00,/product/102,product_view,Referral,Tablet,Safari/iPhone
+E0001427,V0430,2026-01-27T07:16:41+08:00,/products,page_view,Paid Search,Mobile,Chrome/Windows
+E0001742,V0113,2026-02-25T11:40:22+00:00,/cart,add_to_cart,Social,Desktop,Safari/Mac
+E0002470,V0415,2026-03-02T06:24:09+08:00,/product/105,product_view,Paid Search,Tablet,Safari/Mac
+E0004197,V0488,2026-01-28T15:41:13+01:00,/product/101,product_view,Paid Search,Desktop,Chrome/Android
+E0000040,BOT0031,2026-01-16T17:09:50+01:00,/search,page_view,Organic Search,Desktop,Googlebot
+E0000262,BOT0037,2026-02-19T03:51:48+08:00,/checkout,begin_checkout,Referral,Tablet,HeadlessChrome Bot
+E0002244,V0183,2026-02-19T08:02:04+00:00,/product/104,product_view,Paid Search,Tablet,Chrome/Windows
+E0000656,V0434,2026-01-07T00:21:06+01:00,/product/105,product_view,Organic Search,Tablet,Firefox/Linux
+E0003723,V0062,2026-01-30T21:45:32-05:00,/product/105,product_view,Social,Mobile,Firefox/Linux
+E0001033,V0183,2026-01-11T22:58:15+00:00,/product/101,product_view,Referral,Tablet,Safari/iPhone
+E0002522,V0191,2026-02-26T23:34:13-08:00,/product/101,product_view,Organic Search,Mobile,Firefox/Linux
+E0000907,V0010,2026-02-19T20:13:28+05:30,/search,page_view,Organic Search,Desktop,Safari/iPhone
+E0002712,V0011,2026-02-14T20:25:07+00:00,/,page_view,Social,Mobile,Firefox/Linux
+E0002802,V0474,2026-02-08T05:39:44-05:00,/blog,page_view,Referral,Desktop,Firefox/Linux
+E0002021,V0367,2026-02-23T20:18:59-08:00,/product/105,product_view,Referral,Tablet,Firefox/Linux
+E0003264,V0188,2026-01-15T05:04:01+05:30,/cart,add_to_cart,Referral,Tablet,Safari/Mac
+E0000885,V0422,2026-01-08T20:01:24+08:00,/product/103,product_view,Referral,Desktop,Safari/iPhone
+E0002684,V0387,2026-02-19T17:05:02+01:00,/,page_view,Social,Mobile,Firefox/Linux
+E0004380,V0548,2026-02-17T01:57:50-05:00,/product/101,product_view,Paid Search,Mobile,Chrome/Windows
+E0002770,V0011,2026-02-14T22:24:18+00:00,/blog,page_view,Social,Desktop,Firefox/Linux
+E0002584,V0341,2026-02-04T20:06:05-05:00,/search,page_view,Referral,Desktop,Safari/iPhone
+E0003757,V0313,2026-02-17T09:57:10+05:30,/blog,page_view,Referral,Tablet,Chrome/Android
+E0002309,V0300,2026-02-21T21:37:51+08:00,/search,page_view,Direct,Mobile,Chrome/Android
+E0000236,BOT0038,2026-02-06T03:13:11+08:00,/product/105,product_view,Direct,Mobile,Bingbot
+E0003148,V0490,2026-01-20T02:25:29-05:00,/products,page_view,Organic Search,Tablet,Safari/iPhone
+E0004088,V0187,2026-02-08T14:42:26+05:30,/product/104,product_view,Organic Search,Mobile,Safari/Mac
+E0003104,V0089,2026-02-15T05:10:48-08:00,/confirmation,purchase,Paid Search,Tablet,Chrome/Android
+E0000123,BOT0005,2026-02-26T20:14:20-08:00,/,page_view,Paid Search,Tablet,HeadlessChrome Bot
+E0001329,V0289,2026-02-18T19:35:35+00:00,/,page_view,Organic Search,Mobile,Chrome/Android
+E0002274,V0020,2026-02-20T14:09:31+00:00,/product/101,product_view,Paid Search,Mobile,Safari/iPhone
+E0001348,V0363,2026-02-09T04:25:24+05:30,/product/105,product_view,Direct,Desktop,Safari/Mac
+E0003023,V0138,2026-02-28T01:36:32+00:00,/cart,add_to_cart,Referral,Desktop,Chrome/Windows
+E0003705,V0412,2026-01-20T05:50:07+05:30,/product/102,product_view,Direct,Tablet,Safari/Mac

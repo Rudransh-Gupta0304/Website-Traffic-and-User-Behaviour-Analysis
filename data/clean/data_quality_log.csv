@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Duplicate event rows,Kept the first exact row and saved additional identical rows in raw_events_duplicates.csv.,46
+Missing visitor_id,Replaced missing IDs with UNKNOWN_<event_id>; these records must not be merged into a real visitor's sessions.,20
+Invalid or missing event_timestamp,Converted valid timestamps to UTC; retained invalid timestamp rows with a blank timestamp for review.,10
+Missing or invalid page_url,"Normalised valid paths; replaced blank, malformed, or full-URL values with /unknown.",21
+Missing or invalid event_type,Trimmed and lowercased known event types; replaced missing or unrecognised values with unknown.,10
+"Inconsistent, missing, or unrecognised traffic_source","Mapped known labels to Direct, Organic Search, Paid Search, Social, or Referral; mapped other values to Other.",17
+Missing or invalid device_type,"Standardised Desktop, Mobile, and Tablet; mapped missing or unrecognised values to Unknown.",10
+Bot traffic identified,"Added is_bot=True when user_agent contains bot, crawler, spider, slurp, or headless; retained all bot rows.",377
+Unknown page lookup entry,Added /unknown to pages_clean.csv so unresolved event paths have a reference-table entry.,1
+Other traffic-source lookup entry,Added Other to traffic_sources_clean.csv so unrecognised event sources have a reference-table entry.,1
